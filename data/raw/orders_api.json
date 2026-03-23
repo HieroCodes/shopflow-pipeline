@@ -1,0 +1,7913 @@
+[
+  {
+    "order_id": "ORD-API-00001",
+    "customer_id": "CUST-0284",
+    "product_id": "PROD-0150",
+    "order_date": "2024-10-02",
+    "quantity": 6,
+    "amount": 311.89,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00002",
+    "customer_id": "CUST-0047",
+    "product_id": "PROD-0147",
+    "order_date": "2024-09-10",
+    "quantity": 10,
+    "amount": 1909.4,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00003",
+    "customer_id": "CUST-0236",
+    "product_id": "PROD-0157",
+    "order_date": "2024-04-06",
+    "quantity": 3,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00004",
+    "customer_id": "CUST-0198",
+    "product_id": "PROD-0115",
+    "order_date": "2024-04-23",
+    "quantity": 4,
+    "amount": 876.03,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00005",
+    "customer_id": "CUST-0197",
+    "product_id": "PROD-0158",
+    "order_date": "2024-04-22",
+    "quantity": 7,
+    "amount": 1480.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00006",
+    "customer_id": "CUST-0269",
+    "product_id": "PROD-0088",
+    "order_date": "2024-07-03",
+    "quantity": 6,
+    "amount": 1581.28,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00007",
+    "customer_id": "CUST-0040",
+    "product_id": "PROD-0154",
+    "order_date": "2024-12-26",
+    "quantity": 7,
+    "amount": 752.19,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00008",
+    "product_id": "PROD-0060",
+    "order_date": "2024-03-14",
+    "quantity": 7,
+    "amount": 505.04,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00009",
+    "customer_id": "CUST-0034",
+    "product_id": "PROD-0116",
+    "order_date": "2024-07-05",
+    "quantity": 1,
+    "amount": 1294.5,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00010",
+    "customer_id": "CUST-0046",
+    "product_id": "PROD-0112",
+    "order_date": "2024-04-17",
+    "quantity": 5,
+    "amount": 1819.28,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00011",
+    "customer_id": "CUST-0300",
+    "product_id": "PROD-0166",
+    "order_date": "2024-07-06",
+    "quantity": 9,
+    "amount": 345.4,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00012",
+    "customer_id": "CUST-0118",
+    "product_id": "PROD-0024",
+    "order_date": "2024-10-11",
+    "quantity": 3,
+    "amount": 105.48,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00013",
+    "customer_id": "CUST-0151",
+    "product_id": "PROD-0037",
+    "order_date": "2024-01-12",
+    "quantity": 7,
+    "amount": 911.67,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00014",
+    "customer_id": "CUST-0048",
+    "product_id": "PROD-0159",
+    "order_date": "2024-10-12",
+    "quantity": 1,
+    "amount": 471.31,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00015",
+    "customer_id": "CUST-0241",
+    "product_id": "PROD-0109",
+    "order_date": "2024-02-04",
+    "quantity": 3,
+    "amount": 583.6,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00016",
+    "customer_id": "CUST-0138",
+    "product_id": "PROD-0046",
+    "order_date": "2024-06-09",
+    "quantity": 9,
+    "amount": 1547.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00017",
+    "customer_id": "CUST-0096",
+    "product_id": "PROD-0063",
+    "order_date": "2024-01-10",
+    "quantity": 1,
+    "amount": 1071.98,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00018",
+    "customer_id": "CUST-0086",
+    "product_id": "PROD-0013",
+    "order_date": "2024-08-03",
+    "quantity": 8,
+    "amount": 793.67,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00019",
+    "customer_id": "CUST-0233",
+    "product_id": "PROD-0045",
+    "order_date": "2024-07-14",
+    "quantity": 2,
+    "amount": 930.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00020",
+    "customer_id": "CUST-0148",
+    "product_id": "PROD-0118",
+    "order_date": "2024-06-25",
+    "quantity": 9,
+    "amount": 280.45,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00021",
+    "customer_id": "CUST-0239",
+    "product_id": "PROD-0166",
+    "order_date": "2024-09-22",
+    "quantity": 9,
+    "amount": 1778.7,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00022",
+    "customer_id": "CUST-0209",
+    "product_id": "PROD-0043",
+    "order_date": "2024-01-16",
+    "quantity": 9,
+    "amount": 1051.71,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00023",
+    "product_id": "PROD-0155",
+    "order_date": "2024-11-19",
+    "quantity": 7,
+    "amount": 1685.47,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00024",
+    "customer_id": "CUST-0076",
+    "product_id": "PROD-0116",
+    "order_date": "2024-12-10",
+    "quantity": 10,
+    "amount": 438.99,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00025",
+    "customer_id": "CUST-0117",
+    "product_id": "PROD-0113",
+    "order_date": "2024-05-12",
+    "quantity": 5,
+    "amount": 293.21,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00026",
+    "customer_id": "CUST-0027",
+    "product_id": "PROD-0063",
+    "order_date": "2024-08-13",
+    "quantity": 3,
+    "amount": 269.52,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00027",
+    "customer_id": "CUST-0222",
+    "product_id": "PROD-0020",
+    "order_date": "2024-12-14",
+    "quantity": 10,
+    "amount": 1819.69,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00028",
+    "customer_id": "CUST-0170",
+    "product_id": "PROD-0050",
+    "order_date": "2024-12-28",
+    "quantity": 5,
+    "amount": 144.83,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00029",
+    "customer_id": "CUST-0261",
+    "product_id": "PROD-0056",
+    "order_date": "2024-10-31",
+    "quantity": 9,
+    "amount": 129.18,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00030",
+    "customer_id": "CUST-0146",
+    "product_id": "PROD-0095",
+    "order_date": "2024-04-06",
+    "quantity": 1,
+    "amount": 1247.33,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00031",
+    "customer_id": "CUST-0019",
+    "product_id": "PROD-0171",
+    "order_date": "2024-02-11",
+    "quantity": 9,
+    "amount": 1529.64,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00032",
+    "customer_id": "CUST-0226",
+    "product_id": "PROD-0188",
+    "order_date": "2024-06-05",
+    "quantity": 5,
+    "amount": 667.0,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00033",
+    "customer_id": "CUST-0022",
+    "product_id": "PROD-0012",
+    "order_date": "2024-09-15",
+    "quantity": 5,
+    "amount": 794.85,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00034",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0066",
+    "order_date": "2024-04-01",
+    "quantity": 4,
+    "amount": 859.55,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00035",
+    "customer_id": "CUST-0113",
+    "product_id": "PROD-0120",
+    "order_date": "2024-11-23",
+    "quantity": 3,
+    "amount": 1576.15,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00036",
+    "customer_id": "CUST-0191",
+    "product_id": "PROD-0121",
+    "order_date": "2024-08-21",
+    "quantity": 5,
+    "amount": 1237.43,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00037",
+    "customer_id": "CUST-0267",
+    "product_id": "PROD-0175",
+    "order_date": "2024-04-03",
+    "quantity": 5,
+    "amount": 1058.15,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00038",
+    "customer_id": "CUST-0169",
+    "product_id": "PROD-0131",
+    "order_date": "2024-07-19",
+    "quantity": 5,
+    "amount": 971.96,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00039",
+    "customer_id": "CUST-0132",
+    "product_id": "PROD-0028",
+    "order_date": "2024-06-18",
+    "quantity": 3,
+    "amount": 1605.33,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00040",
+    "customer_id": "CUST-0051",
+    "product_id": "PROD-0179",
+    "order_date": "2024-04-18",
+    "quantity": 9,
+    "amount": 1811.3,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00041",
+    "customer_id": "CUST-0084",
+    "product_id": "PROD-0160",
+    "order_date": "2024-11-05",
+    "quantity": 8,
+    "amount": 171.45,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00042",
+    "customer_id": "CUST-0222",
+    "order_date": "2024-01-11",
+    "quantity": 7,
+    "amount": 876.89,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00043",
+    "customer_id": "CUST-0252",
+    "product_id": "PROD-0102",
+    "order_date": "2024-05-18",
+    "quantity": 10,
+    "amount": 978.17,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00044",
+    "customer_id": "CUST-0168",
+    "product_id": "PROD-0152",
+    "order_date": "2024-01-06",
+    "quantity": 7,
+    "amount": 678.86,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00045",
+    "customer_id": "CUST-0253",
+    "order_date": "2024-02-28",
+    "quantity": 3,
+    "amount": 1085.34,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00046",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0171",
+    "order_date": "2024-03-06",
+    "quantity": 10,
+    "amount": 1360.69,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00047",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0050",
+    "order_date": "2024-12-07",
+    "quantity": 3,
+    "amount": 1976.49,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00048",
+    "customer_id": "CUST-0270",
+    "product_id": "PROD-0019",
+    "order_date": "2024-06-28",
+    "quantity": 10,
+    "amount": 1234.72,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00049",
+    "customer_id": "CUST-0115",
+    "product_id": "PROD-0177",
+    "order_date": "2024-03-06",
+    "quantity": 5,
+    "amount": 997.87,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00050",
+    "customer_id": "CUST-0261",
+    "product_id": "PROD-0079",
+    "order_date": "2024-07-01",
+    "quantity": 5,
+    "amount": 723.92,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00051",
+    "customer_id": "CUST-0108",
+    "product_id": "PROD-0062",
+    "order_date": "2024-11-06",
+    "quantity": 8,
+    "amount": 1335.85,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00052",
+    "customer_id": "CUST-0230",
+    "product_id": "PROD-0033",
+    "order_date": "2024-09-13",
+    "quantity": 3,
+    "amount": 303.88,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00053",
+    "customer_id": "CUST-0223",
+    "product_id": "PROD-0105",
+    "order_date": "2024-01-27",
+    "quantity": 2,
+    "amount": 1440.09,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00054",
+    "customer_id": "CUST-0108",
+    "product_id": "PROD-0122",
+    "order_date": "2024-08-12",
+    "quantity": 1,
+    "amount": 1875.5,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00055",
+    "customer_id": "CUST-0255",
+    "product_id": "PROD-0119",
+    "order_date": "2024-06-16",
+    "quantity": 7,
+    "amount": 785.22,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00056",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0180",
+    "order_date": "2024-07-10",
+    "quantity": 3,
+    "amount": 1320.23,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00057",
+    "customer_id": "CUST-0172",
+    "product_id": "PROD-0038",
+    "order_date": "2024-01-15",
+    "quantity": 1,
+    "amount": 1752.29,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00058",
+    "customer_id": "CUST-0214",
+    "product_id": "PROD-0010",
+    "order_date": "2024-05-26",
+    "quantity": 1,
+    "amount": 1444.36,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00059",
+    "customer_id": "CUST-0257",
+    "product_id": "PROD-0052",
+    "order_date": "2024-03-06",
+    "quantity": 4,
+    "amount": 218.15,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00060",
+    "customer_id": "CUST-0271",
+    "product_id": "PROD-0152",
+    "order_date": "2024-12-10",
+    "quantity": 10,
+    "amount": 1066.43,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00061",
+    "customer_id": "CUST-0281",
+    "product_id": "PROD-0075",
+    "order_date": "2024-10-11",
+    "quantity": 9,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00062",
+    "customer_id": "CUST-0214",
+    "product_id": "PROD-0119",
+    "order_date": "2024-06-01",
+    "quantity": 10,
+    "amount": 954.29,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00063",
+    "customer_id": "CUST-0020",
+    "product_id": "PROD-0059",
+    "order_date": "2024-06-12",
+    "quantity": 10,
+    "amount": 607.56,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00064",
+    "customer_id": "CUST-0002",
+    "product_id": "PROD-0111",
+    "order_date": "2024-03-09",
+    "quantity": 1,
+    "amount": 485.57,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00065",
+    "customer_id": "CUST-0157",
+    "product_id": "PROD-0197",
+    "order_date": "2024-11-04",
+    "quantity": 10,
+    "amount": 42.52,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00066",
+    "customer_id": "CUST-0121",
+    "product_id": "PROD-0100",
+    "order_date": "2024-02-29",
+    "quantity": 9,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00067",
+    "customer_id": "CUST-0126",
+    "product_id": "PROD-0123",
+    "order_date": "2024-12-19",
+    "quantity": 1,
+    "amount": 168.56,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00068",
+    "customer_id": "CUST-0213",
+    "product_id": "PROD-0042",
+    "order_date": "2024-07-30",
+    "quantity": 7,
+    "amount": 1346.9,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00069",
+    "customer_id": "CUST-0281",
+    "product_id": "PROD-0164",
+    "order_date": "2024-04-07",
+    "quantity": 2,
+    "amount": 1995.79,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00070",
+    "customer_id": "CUST-0139",
+    "product_id": "PROD-0046",
+    "order_date": "2024-11-03",
+    "quantity": 2,
+    "amount": 141.3,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00071",
+    "customer_id": "CUST-0247",
+    "product_id": "PROD-0172",
+    "order_date": "2024-05-25",
+    "quantity": 10,
+    "amount": 1026.45,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00072",
+    "customer_id": "CUST-0280",
+    "product_id": "PROD-0065",
+    "order_date": "2024-02-10",
+    "quantity": 1,
+    "amount": 1615.14,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00073",
+    "customer_id": "CUST-0176",
+    "product_id": "PROD-0042",
+    "order_date": "2024-11-09",
+    "quantity": 9,
+    "amount": 332.96,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00074",
+    "customer_id": "CUST-0200",
+    "product_id": "PROD-0194",
+    "order_date": "2024-10-31",
+    "quantity": 7,
+    "amount": 69.28,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00075",
+    "customer_id": "CUST-0248",
+    "product_id": "PROD-0199",
+    "order_date": "2024-12-02",
+    "quantity": 10,
+    "amount": 1245.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00076",
+    "customer_id": "CUST-0235",
+    "product_id": "PROD-0100",
+    "order_date": "2024-12-12",
+    "quantity": 6,
+    "amount": 1119.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00077",
+    "customer_id": "CUST-0009",
+    "product_id": "PROD-0171",
+    "order_date": "2024-01-24",
+    "quantity": 6,
+    "amount": 1146.17,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00078",
+    "customer_id": "CUST-0050",
+    "product_id": "PROD-0153",
+    "order_date": "2024-01-21",
+    "quantity": 9,
+    "amount": 179.6,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00079",
+    "customer_id": "CUST-0017",
+    "product_id": "PROD-0164",
+    "order_date": "2024-06-09",
+    "quantity": 6,
+    "amount": 248.31,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00080",
+    "customer_id": "CUST-0154",
+    "product_id": "PROD-0171",
+    "order_date": "2024-10-03",
+    "quantity": 3,
+    "amount": 119.28,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00081",
+    "customer_id": "CUST-0272",
+    "product_id": "PROD-0094",
+    "order_date": "2024-05-19",
+    "quantity": 2,
+    "amount": 1962.81,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00082",
+    "customer_id": "CUST-0048",
+    "product_id": "PROD-0036",
+    "order_date": "2024-09-12",
+    "quantity": 9,
+    "amount": 662.23,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00083",
+    "customer_id": "CUST-0163",
+    "product_id": "PROD-0032",
+    "order_date": "2024-03-16",
+    "quantity": 3,
+    "amount": 1538.32,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00084",
+    "customer_id": "CUST-0282",
+    "product_id": "PROD-0194",
+    "order_date": "2024-06-04",
+    "quantity": 9,
+    "amount": 1684.52,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00085",
+    "customer_id": "CUST-0153",
+    "order_date": "2024-11-15",
+    "quantity": 7,
+    "amount": 1813.58,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00086",
+    "product_id": "PROD-0036",
+    "order_date": "2024-11-20",
+    "quantity": 2,
+    "amount": 545.41,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00087",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0104",
+    "order_date": "2024-04-06",
+    "quantity": 9,
+    "amount": 943.75,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00088",
+    "customer_id": "CUST-0087",
+    "product_id": "PROD-0048",
+    "order_date": "2024-04-03",
+    "quantity": 10,
+    "amount": 173.2,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00089",
+    "customer_id": "CUST-0261",
+    "product_id": "PROD-0062",
+    "order_date": "2024-12-05",
+    "quantity": 7,
+    "amount": 347.05,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00090",
+    "customer_id": "CUST-0122",
+    "product_id": "PROD-0016",
+    "order_date": "2024-03-15",
+    "quantity": 7,
+    "amount": 990.38,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00091",
+    "customer_id": "CUST-0211",
+    "product_id": "PROD-0149",
+    "order_date": "2024-06-28",
+    "quantity": 5,
+    "amount": 281.06,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00092",
+    "customer_id": "CUST-0255",
+    "product_id": "PROD-0001",
+    "order_date": "2024-06-12",
+    "quantity": 2,
+    "amount": 1300.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00093",
+    "customer_id": "CUST-0298",
+    "order_date": "2024-11-10",
+    "quantity": 4,
+    "amount": 1630.75,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00094",
+    "customer_id": "CUST-0069",
+    "product_id": "PROD-0056",
+    "order_date": "2024-07-28",
+    "quantity": 5,
+    "amount": 1371.3,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00095",
+    "customer_id": "CUST-0175",
+    "product_id": "PROD-0053",
+    "order_date": "2024-05-16",
+    "quantity": 8,
+    "amount": 832.58,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00096",
+    "customer_id": "CUST-0194",
+    "product_id": "PROD-0169",
+    "order_date": "2024-10-17",
+    "quantity": 9,
+    "amount": 1954.73,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00097",
+    "customer_id": "CUST-0097",
+    "product_id": "PROD-0171",
+    "order_date": "2024-11-14",
+    "quantity": 4,
+    "amount": 784.53,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00098",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0016",
+    "order_date": "2024-07-06",
+    "quantity": 8,
+    "amount": 932.53,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00099",
+    "customer_id": "CUST-0219",
+    "product_id": "PROD-0197",
+    "order_date": "2024-05-03",
+    "quantity": 1,
+    "amount": 565.86,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00100",
+    "customer_id": "CUST-0231",
+    "product_id": "PROD-0052",
+    "order_date": "2024-10-28",
+    "quantity": 5,
+    "amount": 1292.06,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00101",
+    "customer_id": "CUST-0009",
+    "product_id": "PROD-0200",
+    "order_date": "2024-05-02",
+    "quantity": 4,
+    "amount": 1810.57,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00102",
+    "customer_id": "CUST-0190",
+    "product_id": "PROD-0134",
+    "order_date": "2024-10-30",
+    "quantity": 5,
+    "amount": 228.55,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00103",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0028",
+    "order_date": "2024-06-03",
+    "quantity": 4,
+    "amount": 50.4,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00104",
+    "customer_id": "CUST-0271",
+    "product_id": "PROD-0001",
+    "order_date": "2024-05-19",
+    "quantity": 3,
+    "amount": 1258.76,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00105",
+    "customer_id": "CUST-0100",
+    "product_id": "PROD-0048",
+    "order_date": "2024-01-19",
+    "quantity": 2,
+    "amount": 12.91,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00106",
+    "customer_id": "CUST-0206",
+    "product_id": "PROD-0172",
+    "order_date": "2024-05-16",
+    "quantity": 10,
+    "amount": 1176.52,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00107",
+    "customer_id": "CUST-0173",
+    "product_id": "PROD-0092",
+    "order_date": "2024-04-30",
+    "quantity": 8,
+    "amount": 656.18,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00108",
+    "customer_id": "CUST-0053",
+    "product_id": "PROD-0145",
+    "order_date": "2024-07-02",
+    "quantity": 3,
+    "amount": 1382.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00109",
+    "customer_id": "CUST-0281",
+    "product_id": "PROD-0113",
+    "order_date": "2024-02-03",
+    "quantity": 3,
+    "amount": 214.2,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00110",
+    "customer_id": "CUST-0210",
+    "product_id": "PROD-0031",
+    "order_date": "2024-12-20",
+    "quantity": 5,
+    "amount": 1837.22,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00111",
+    "customer_id": "CUST-0048",
+    "product_id": "PROD-0065",
+    "order_date": "2024-02-28",
+    "quantity": 10,
+    "amount": 1227.43,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00112",
+    "customer_id": "CUST-0004",
+    "product_id": "PROD-0126",
+    "order_date": "2024-06-06",
+    "quantity": 4,
+    "amount": 1086.74,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00113",
+    "customer_id": "CUST-0143",
+    "product_id": "PROD-0001",
+    "order_date": "2024-03-17",
+    "quantity": 7,
+    "amount": 1850.37,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00114",
+    "customer_id": "CUST-0050",
+    "product_id": "PROD-0161",
+    "order_date": "2024-04-29",
+    "quantity": 10,
+    "amount": 63.53,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00115",
+    "customer_id": "CUST-0101",
+    "product_id": "PROD-0054",
+    "order_date": "2024-10-28",
+    "quantity": 4,
+    "amount": 1467.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00116",
+    "customer_id": "CUST-0105",
+    "product_id": "PROD-0094",
+    "order_date": "2024-06-15",
+    "quantity": 5,
+    "amount": 72.67,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00117",
+    "customer_id": "CUST-0004",
+    "product_id": "PROD-0044",
+    "order_date": "2024-03-18",
+    "quantity": 6,
+    "amount": 952.72,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00118",
+    "customer_id": "CUST-0109",
+    "product_id": "PROD-0019",
+    "order_date": "2024-08-30",
+    "quantity": 3,
+    "amount": 1531.19,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00119",
+    "customer_id": "CUST-0081",
+    "product_id": "PROD-0153",
+    "order_date": "2024-06-29",
+    "quantity": 9,
+    "amount": 1773.91,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00120",
+    "customer_id": "CUST-0134",
+    "product_id": "PROD-0156",
+    "order_date": "2024-04-24",
+    "quantity": 4,
+    "amount": 565.56,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00121",
+    "customer_id": "CUST-0275",
+    "product_id": "PROD-0120",
+    "order_date": "2024-09-05",
+    "quantity": 2,
+    "amount": 757.3,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00122",
+    "customer_id": "CUST-0274",
+    "product_id": "PROD-0029",
+    "order_date": "2024-10-21",
+    "quantity": 9,
+    "amount": 1476.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00123",
+    "customer_id": "CUST-0093",
+    "product_id": "PROD-0138",
+    "order_date": "2024-09-30",
+    "quantity": 4,
+    "amount": 115.14,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00124",
+    "customer_id": "CUST-0283",
+    "product_id": "PROD-0022",
+    "order_date": "2024-07-02",
+    "quantity": 6,
+    "amount": 490.57,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00125",
+    "customer_id": "CUST-0252",
+    "product_id": "PROD-0053",
+    "order_date": "2024-05-02",
+    "quantity": 3,
+    "amount": 97.6,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00126",
+    "customer_id": "CUST-0280",
+    "product_id": "PROD-0021",
+    "order_date": "2024-10-11",
+    "quantity": 6,
+    "amount": 152.16,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00127",
+    "customer_id": "CUST-0014",
+    "product_id": "PROD-0199",
+    "order_date": "2024-11-18",
+    "quantity": 1,
+    "amount": 1533.3,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00128",
+    "customer_id": "CUST-0098",
+    "product_id": "PROD-0124",
+    "order_date": "2024-06-24",
+    "quantity": 2,
+    "amount": 174.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00129",
+    "customer_id": "CUST-0181",
+    "product_id": "PROD-0081",
+    "order_date": "2024-05-21",
+    "quantity": 7,
+    "amount": 1441.26,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00130",
+    "customer_id": "CUST-0044",
+    "product_id": "PROD-0140",
+    "order_date": "2024-11-23",
+    "quantity": 3,
+    "amount": 529.0,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00131",
+    "customer_id": "CUST-0148",
+    "product_id": "PROD-0129",
+    "order_date": "2024-10-18",
+    "quantity": 10,
+    "amount": 309.65,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00132",
+    "customer_id": "CUST-0026",
+    "product_id": "PROD-0001",
+    "order_date": "2024-07-08",
+    "quantity": 5,
+    "amount": 62.24,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00133",
+    "customer_id": "CUST-0208",
+    "product_id": "PROD-0097",
+    "order_date": "2024-03-07",
+    "quantity": 10,
+    "amount": 1064.77,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00134",
+    "customer_id": "CUST-0026",
+    "product_id": "PROD-0094",
+    "order_date": "2024-07-13",
+    "quantity": 5,
+    "amount": 745.44,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00135",
+    "customer_id": "CUST-0028",
+    "product_id": "PROD-0105",
+    "order_date": "2024-04-08",
+    "quantity": 4,
+    "amount": 1253.78,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00136",
+    "customer_id": "CUST-0009",
+    "product_id": "PROD-0198",
+    "order_date": "2024-11-16",
+    "quantity": 10,
+    "amount": 1575.18,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00137",
+    "customer_id": "CUST-0138",
+    "product_id": "PROD-0013",
+    "order_date": "2024-11-03",
+    "quantity": 2,
+    "amount": 138.38,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00138",
+    "customer_id": "CUST-0133",
+    "product_id": "PROD-0165",
+    "order_date": "2024-03-12",
+    "quantity": 3,
+    "amount": 530.6,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00139",
+    "customer_id": "CUST-0097",
+    "product_id": "PROD-0136",
+    "order_date": "2024-07-11",
+    "quantity": 2,
+    "amount": 762.39,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00140",
+    "customer_id": "CUST-0152",
+    "product_id": "PROD-0186",
+    "order_date": "2024-06-14",
+    "quantity": 3,
+    "amount": 1241.96,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00141",
+    "customer_id": "CUST-0125",
+    "product_id": "PROD-0108",
+    "order_date": "2024-12-18",
+    "quantity": 3,
+    "amount": 325.6,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00142",
+    "customer_id": "CUST-0129",
+    "product_id": "PROD-0022",
+    "order_date": "2024-04-29",
+    "quantity": 8,
+    "amount": 1921.94,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00143",
+    "customer_id": "CUST-0192",
+    "order_date": "2024-06-28",
+    "quantity": 5,
+    "amount": 321.78,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00144",
+    "product_id": "PROD-0076",
+    "order_date": "2024-05-05",
+    "quantity": 4,
+    "amount": 686.46,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00145",
+    "customer_id": "CUST-0144",
+    "product_id": "PROD-0075",
+    "order_date": "2024-12-24",
+    "quantity": 9,
+    "amount": 622.38,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00146",
+    "customer_id": "CUST-0189",
+    "product_id": "PROD-0062",
+    "order_date": "2024-04-13",
+    "quantity": 9,
+    "amount": 1464.25,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00147",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0173",
+    "order_date": "2024-06-21",
+    "quantity": 6,
+    "amount": 936.71,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00148",
+    "customer_id": "CUST-0111",
+    "product_id": "PROD-0054",
+    "order_date": "2024-09-28",
+    "quantity": 6,
+    "amount": 417.23,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00149",
+    "customer_id": "CUST-0114",
+    "product_id": "PROD-0037",
+    "order_date": "2024-06-19",
+    "quantity": 2,
+    "amount": 795.49,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00150",
+    "customer_id": "CUST-0102",
+    "product_id": "PROD-0062",
+    "order_date": "2024-08-22",
+    "quantity": 10,
+    "amount": 1093.31,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00151",
+    "customer_id": "CUST-0021",
+    "product_id": "PROD-0105",
+    "order_date": "2024-05-30",
+    "quantity": 1,
+    "amount": 1998.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00152",
+    "customer_id": "CUST-0168",
+    "product_id": "PROD-0100",
+    "order_date": "2024-06-06",
+    "quantity": 2,
+    "amount": 1519.21,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00153",
+    "customer_id": "CUST-0095",
+    "order_date": "2024-06-22",
+    "quantity": 1,
+    "amount": 31.24,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00154",
+    "customer_id": "CUST-0269",
+    "product_id": "PROD-0004",
+    "order_date": "2024-10-27",
+    "quantity": 4,
+    "amount": 1103.98,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00155",
+    "customer_id": "CUST-0062",
+    "product_id": "PROD-0186",
+    "order_date": "2024-01-18",
+    "quantity": 7,
+    "amount": 1647.85,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00156",
+    "customer_id": "CUST-0030",
+    "product_id": "PROD-0020",
+    "order_date": "2024-11-23",
+    "quantity": 5,
+    "amount": 276.51,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00157",
+    "customer_id": "CUST-0150",
+    "product_id": "PROD-0058",
+    "order_date": "2024-12-17",
+    "quantity": 4,
+    "amount": 226.62,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00158",
+    "customer_id": "CUST-0081",
+    "product_id": "PROD-0056",
+    "order_date": "2024-08-21",
+    "quantity": 10,
+    "amount": 397.46,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00159",
+    "customer_id": "CUST-0048",
+    "product_id": "PROD-0066",
+    "order_date": "2024-04-28",
+    "quantity": 1,
+    "amount": 842.36,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00160",
+    "customer_id": "CUST-0022",
+    "product_id": "PROD-0094",
+    "order_date": "2024-01-24",
+    "quantity": 1,
+    "amount": 1881.93,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00161",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0133",
+    "order_date": "2024-08-10",
+    "quantity": 2,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00162",
+    "customer_id": "CUST-0029",
+    "product_id": "PROD-0134",
+    "order_date": "2024-07-06",
+    "quantity": 4,
+    "amount": 1888.26,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00163",
+    "customer_id": "CUST-0234",
+    "product_id": "PROD-0019",
+    "order_date": "2024-09-07",
+    "quantity": 6,
+    "amount": 778.71,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00164",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0014",
+    "order_date": "2024-03-04",
+    "quantity": 7,
+    "amount": 1796.01,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00165",
+    "customer_id": "CUST-0288",
+    "product_id": "PROD-0165",
+    "order_date": "2024-03-26",
+    "quantity": 3,
+    "amount": 854.7,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00166",
+    "customer_id": "CUST-0156",
+    "product_id": "PROD-0142",
+    "order_date": "2024-11-27",
+    "quantity": 1,
+    "amount": 240.5,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00167",
+    "customer_id": "CUST-0282",
+    "order_date": "2024-01-14",
+    "quantity": 9,
+    "amount": 959.0,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00168",
+    "customer_id": "CUST-0190",
+    "order_date": "2024-02-12",
+    "quantity": 1,
+    "amount": 116.27,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00169",
+    "customer_id": "CUST-0147",
+    "product_id": "PROD-0147",
+    "order_date": "2024-07-14",
+    "quantity": 3,
+    "amount": 1608.54,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00170",
+    "customer_id": "CUST-0294",
+    "product_id": "PROD-0160",
+    "order_date": "2024-10-13",
+    "quantity": 7,
+    "amount": 811.68,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00171",
+    "customer_id": "CUST-0234",
+    "product_id": "PROD-0023",
+    "order_date": "2024-10-16",
+    "quantity": 9,
+    "amount": 1662.26,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00172",
+    "customer_id": "CUST-0290",
+    "product_id": "PROD-0027",
+    "order_date": "2024-03-09",
+    "quantity": 5,
+    "amount": 302.39,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00173",
+    "customer_id": "CUST-0098",
+    "product_id": "PROD-0028",
+    "order_date": "2024-05-20",
+    "quantity": 3,
+    "amount": 1907.04,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00174",
+    "customer_id": "CUST-0287",
+    "order_date": "2024-10-09",
+    "quantity": 7,
+    "amount": 814.38,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00175",
+    "customer_id": "CUST-0214",
+    "product_id": "PROD-0008",
+    "order_date": "2024-02-15",
+    "quantity": 8,
+    "amount": 919.79,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00176",
+    "customer_id": "CUST-0113",
+    "product_id": "PROD-0084",
+    "order_date": "2024-09-23",
+    "quantity": 10,
+    "amount": 1044.79,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00177",
+    "customer_id": "CUST-0146",
+    "product_id": "PROD-0001",
+    "order_date": "2024-10-01",
+    "quantity": 6,
+    "amount": 1673.58,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00178",
+    "customer_id": "CUST-0282",
+    "product_id": "PROD-0038",
+    "order_date": "2024-09-06",
+    "quantity": 7,
+    "amount": 689.27,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00179",
+    "customer_id": "CUST-0282",
+    "product_id": "PROD-0098",
+    "order_date": "2024-02-27",
+    "quantity": 10,
+    "amount": 196.06,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00180",
+    "customer_id": "CUST-0219",
+    "product_id": "PROD-0026",
+    "order_date": "2024-11-16",
+    "quantity": 3,
+    "amount": 1127.97,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00181",
+    "customer_id": "CUST-0099",
+    "product_id": "PROD-0199",
+    "order_date": "2024-09-03",
+    "quantity": 5,
+    "amount": 511.34,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00182",
+    "product_id": "PROD-0008",
+    "order_date": "2024-05-04",
+    "quantity": 3,
+    "amount": 1255.82,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00183",
+    "customer_id": "CUST-0200",
+    "product_id": "PROD-0017",
+    "order_date": "2024-11-22",
+    "quantity": 1,
+    "amount": 1204.78,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00184",
+    "customer_id": "CUST-0172",
+    "product_id": "PROD-0007",
+    "order_date": "2024-04-28",
+    "quantity": 1,
+    "amount": 1339.95,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00185",
+    "customer_id": "CUST-0038",
+    "product_id": "PROD-0189",
+    "order_date": "2024-06-09",
+    "quantity": 6,
+    "amount": 593.14,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00186",
+    "customer_id": "CUST-0227",
+    "product_id": "PROD-0165",
+    "order_date": "2024-06-14",
+    "quantity": 7,
+    "amount": 1744.96,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00187",
+    "customer_id": "CUST-0254",
+    "product_id": "PROD-0113",
+    "order_date": "2024-05-14",
+    "quantity": 8,
+    "amount": 43.47,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00188",
+    "customer_id": "CUST-0211",
+    "product_id": "PROD-0172",
+    "order_date": "2024-11-28",
+    "quantity": 3,
+    "amount": 1454.78,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00189",
+    "customer_id": "CUST-0243",
+    "product_id": "PROD-0099",
+    "order_date": "2024-05-27",
+    "quantity": 1,
+    "amount": 1452.73,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00190",
+    "customer_id": "CUST-0269",
+    "product_id": "PROD-0173",
+    "order_date": "2024-09-30",
+    "quantity": 9,
+    "amount": 55.24,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00191",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0092",
+    "order_date": "2024-11-17",
+    "quantity": 3,
+    "amount": 1875.11,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00192",
+    "customer_id": "CUST-0105",
+    "product_id": "PROD-0043",
+    "order_date": "2024-05-25",
+    "quantity": 2,
+    "amount": 933.87,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00193",
+    "customer_id": "CUST-0263",
+    "product_id": "PROD-0172",
+    "order_date": "2024-12-15",
+    "quantity": 6,
+    "amount": 483.57,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00194",
+    "customer_id": "CUST-0230",
+    "product_id": "PROD-0020",
+    "order_date": "2024-09-26",
+    "quantity": 9,
+    "amount": 388.87,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00195",
+    "customer_id": "CUST-0203",
+    "product_id": "PROD-0076",
+    "order_date": "2024-06-30",
+    "quantity": 9,
+    "amount": 105.09,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00196",
+    "customer_id": "CUST-0105",
+    "product_id": "PROD-0175",
+    "order_date": "2024-01-31",
+    "quantity": 5,
+    "amount": 480.65,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00197",
+    "product_id": "PROD-0171",
+    "order_date": "2024-03-02",
+    "quantity": 9,
+    "amount": 1484.42,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00198",
+    "customer_id": "CUST-0275",
+    "product_id": "PROD-0047",
+    "order_date": "2024-04-26",
+    "quantity": 2,
+    "amount": 1757.58,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00199",
+    "customer_id": "CUST-0252",
+    "product_id": "PROD-0188",
+    "order_date": "2024-12-08",
+    "quantity": 10,
+    "amount": 1471.75,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00200",
+    "product_id": "PROD-0046",
+    "order_date": "2024-06-26",
+    "quantity": 9,
+    "amount": 1754.52,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00201",
+    "customer_id": "CUST-0012",
+    "product_id": "PROD-0127",
+    "order_date": "2024-08-06",
+    "quantity": 10,
+    "amount": 1919.94,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00202",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0104",
+    "order_date": "2024-01-26",
+    "quantity": 8,
+    "amount": 912.61,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00203",
+    "customer_id": "CUST-0002",
+    "product_id": "PROD-0097",
+    "order_date": "2024-06-27",
+    "quantity": 9,
+    "amount": 736.52,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00204",
+    "product_id": "PROD-0023",
+    "order_date": "2024-01-26",
+    "quantity": 7,
+    "amount": 662.5,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00205",
+    "customer_id": "CUST-0136",
+    "product_id": "PROD-0104",
+    "order_date": "2024-12-29",
+    "quantity": 10,
+    "amount": 1874.75,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00206",
+    "customer_id": "CUST-0072",
+    "product_id": "PROD-0084",
+    "order_date": "2024-10-06",
+    "quantity": 10,
+    "amount": 1963.59,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00207",
+    "customer_id": "CUST-0278",
+    "product_id": "PROD-0074",
+    "order_date": "2024-12-01",
+    "quantity": 9,
+    "amount": 478.09,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00208",
+    "customer_id": "CUST-0118",
+    "product_id": "PROD-0170",
+    "order_date": "2024-12-24",
+    "quantity": 9,
+    "amount": 1598.79,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00209",
+    "customer_id": "CUST-0153",
+    "product_id": "PROD-0156",
+    "order_date": "2024-08-02",
+    "quantity": 6,
+    "amount": 1300.26,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00210",
+    "customer_id": "CUST-0232",
+    "product_id": "PROD-0161",
+    "order_date": "2024-02-06",
+    "quantity": 9,
+    "amount": 574.3,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00211",
+    "customer_id": "CUST-0092",
+    "product_id": "PROD-0061",
+    "order_date": "2024-05-29",
+    "quantity": 9,
+    "amount": 192.41,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00212",
+    "customer_id": "CUST-0232",
+    "product_id": "PROD-0071",
+    "order_date": "2024-02-05",
+    "quantity": 7,
+    "amount": 62.17,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00213",
+    "customer_id": "CUST-0273",
+    "product_id": "PROD-0127",
+    "order_date": "2024-04-20",
+    "quantity": 7,
+    "amount": 994.85,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00214",
+    "customer_id": "CUST-0079",
+    "product_id": "PROD-0034",
+    "order_date": "2024-10-03",
+    "quantity": 6,
+    "amount": 1439.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00215",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0103",
+    "order_date": "2024-12-30",
+    "quantity": 3,
+    "amount": 1366.31,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00216",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0194",
+    "order_date": "2024-09-08",
+    "quantity": 7,
+    "amount": 1330.5,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00217",
+    "customer_id": "CUST-0086",
+    "product_id": "PROD-0072",
+    "order_date": "2024-06-15",
+    "quantity": 9,
+    "amount": 1349.29,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00218",
+    "customer_id": "CUST-0202",
+    "product_id": "PROD-0118",
+    "order_date": "2024-12-30",
+    "quantity": 10,
+    "amount": 1869.12,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00219",
+    "customer_id": "CUST-0069",
+    "product_id": "PROD-0175",
+    "order_date": "2024-02-09",
+    "quantity": 9,
+    "amount": 1280.22,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00220",
+    "customer_id": "CUST-0100",
+    "product_id": "PROD-0140",
+    "order_date": "2024-10-31",
+    "quantity": 10,
+    "amount": 1733.92,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00221",
+    "customer_id": "CUST-0173",
+    "product_id": "PROD-0185",
+    "order_date": "2024-03-29",
+    "quantity": 8,
+    "amount": 381.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00222",
+    "customer_id": "CUST-0114",
+    "product_id": "PROD-0178",
+    "order_date": "2024-01-13",
+    "quantity": 4,
+    "amount": 813.27,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00223",
+    "customer_id": "CUST-0201",
+    "product_id": "PROD-0095",
+    "order_date": "2024-03-23",
+    "quantity": 6,
+    "amount": 1124.27,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00224",
+    "customer_id": "CUST-0165",
+    "product_id": "PROD-0194",
+    "order_date": "2024-06-02",
+    "quantity": 8,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00225",
+    "customer_id": "CUST-0062",
+    "product_id": "PROD-0173",
+    "order_date": "2024-11-30",
+    "quantity": 9,
+    "amount": 1259.97,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00226",
+    "customer_id": "CUST-0102",
+    "product_id": "PROD-0134",
+    "order_date": "2024-01-09",
+    "quantity": 6,
+    "amount": 337.98,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00227",
+    "customer_id": "CUST-0046",
+    "product_id": "PROD-0084",
+    "order_date": "2024-02-17",
+    "quantity": 5,
+    "amount": 795.12,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00228",
+    "customer_id": "CUST-0110",
+    "product_id": "PROD-0108",
+    "order_date": "2024-10-06",
+    "quantity": 8,
+    "amount": 738.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00229",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0005",
+    "order_date": "2024-12-30",
+    "quantity": 10,
+    "amount": 1704.6,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00230",
+    "customer_id": "CUST-0045",
+    "product_id": "PROD-0010",
+    "order_date": "2024-09-21",
+    "quantity": 6,
+    "amount": 574.12,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00231",
+    "customer_id": "CUST-0068",
+    "product_id": "PROD-0194",
+    "order_date": "2024-03-09",
+    "quantity": 8,
+    "amount": 1127.36,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00232",
+    "customer_id": "CUST-0071",
+    "product_id": "PROD-0085",
+    "order_date": "2024-11-12",
+    "quantity": 9,
+    "amount": 810.37,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00233",
+    "customer_id": "CUST-0299",
+    "product_id": "PROD-0130",
+    "order_date": "2024-02-02",
+    "quantity": 7,
+    "amount": 1729.43,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00234",
+    "customer_id": "CUST-0173",
+    "product_id": "PROD-0131",
+    "order_date": "2024-02-15",
+    "quantity": 6,
+    "amount": 285.06,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00235",
+    "customer_id": "CUST-0163",
+    "product_id": "PROD-0183",
+    "order_date": "2024-12-26",
+    "quantity": 10,
+    "amount": 1929.43,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00236",
+    "customer_id": "CUST-0220",
+    "product_id": "PROD-0086",
+    "order_date": "2024-12-17",
+    "quantity": 1,
+    "amount": 1935.59,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00237",
+    "customer_id": "CUST-0118",
+    "product_id": "PROD-0151",
+    "order_date": "2024-10-22",
+    "quantity": 4,
+    "amount": 751.28,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00238",
+    "customer_id": "CUST-0163",
+    "product_id": "PROD-0018",
+    "order_date": "2024-07-12",
+    "quantity": 4,
+    "amount": 1600.63,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00239",
+    "customer_id": "CUST-0094",
+    "product_id": "PROD-0175",
+    "order_date": "2024-03-11",
+    "quantity": 2,
+    "amount": 1115.54,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00240",
+    "customer_id": "CUST-0252",
+    "product_id": "PROD-0037",
+    "order_date": "2024-08-22",
+    "quantity": 8,
+    "amount": 1177.0,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00241",
+    "customer_id": "CUST-0150",
+    "order_date": "2024-08-13",
+    "quantity": 7,
+    "amount": 1441.53,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00242",
+    "customer_id": "CUST-0148",
+    "product_id": "PROD-0054",
+    "order_date": "2024-04-25",
+    "quantity": 2,
+    "amount": 1839.29,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00243",
+    "customer_id": "CUST-0098",
+    "product_id": "PROD-0017",
+    "order_date": "2024-11-15",
+    "quantity": 3,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00244",
+    "customer_id": "CUST-0031",
+    "product_id": "PROD-0097",
+    "order_date": "2024-05-16",
+    "quantity": 1,
+    "amount": 1251.9,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00245",
+    "customer_id": "CUST-0238",
+    "product_id": "PROD-0089",
+    "order_date": "2024-12-04",
+    "quantity": 1,
+    "amount": 1437.91,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00246",
+    "customer_id": "CUST-0093",
+    "product_id": "PROD-0090",
+    "order_date": "2024-09-27",
+    "quantity": 8,
+    "amount": 362.11,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00247",
+    "customer_id": "CUST-0195",
+    "product_id": "PROD-0040",
+    "order_date": "2024-03-16",
+    "quantity": 10,
+    "amount": 972.83,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00248",
+    "customer_id": "CUST-0284",
+    "product_id": "PROD-0062",
+    "order_date": "2024-12-14",
+    "quantity": 2,
+    "amount": 771.0,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00249",
+    "customer_id": "CUST-0090",
+    "product_id": "PROD-0017",
+    "order_date": "2024-01-04",
+    "quantity": 8,
+    "amount": 1294.39,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00250",
+    "customer_id": "CUST-0015",
+    "product_id": "PROD-0084",
+    "order_date": "2024-09-17",
+    "quantity": 3,
+    "amount": 1913.82,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00251",
+    "customer_id": "CUST-0052",
+    "product_id": "PROD-0188",
+    "order_date": "2024-04-29",
+    "quantity": 7,
+    "amount": 1764.3,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00252",
+    "customer_id": "CUST-0074",
+    "product_id": "PROD-0061",
+    "order_date": "2024-03-03",
+    "quantity": 3,
+    "amount": 1110.74,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00253",
+    "customer_id": "CUST-0158",
+    "product_id": "PROD-0069",
+    "order_date": "2024-04-06",
+    "quantity": 7,
+    "amount": 647.21,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00254",
+    "customer_id": "CUST-0202",
+    "product_id": "PROD-0075",
+    "order_date": "2024-10-21",
+    "quantity": 4,
+    "amount": 445.54,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00255",
+    "customer_id": "CUST-0060",
+    "product_id": "PROD-0047",
+    "order_date": "2024-04-01",
+    "quantity": 8,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00256",
+    "customer_id": "CUST-0083",
+    "product_id": "PROD-0015",
+    "order_date": "2024-09-11",
+    "quantity": 6,
+    "amount": 885.88,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00257",
+    "customer_id": "CUST-0110",
+    "product_id": "PROD-0126",
+    "order_date": "2024-09-28",
+    "quantity": 6,
+    "amount": 1440.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00258",
+    "customer_id": "CUST-0051",
+    "product_id": "PROD-0035",
+    "order_date": "2024-02-07",
+    "quantity": 6,
+    "amount": 306.99,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00259",
+    "customer_id": "CUST-0023",
+    "product_id": "PROD-0068",
+    "order_date": "2024-04-15",
+    "quantity": 9,
+    "amount": 84.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00260",
+    "customer_id": "CUST-0108",
+    "product_id": "PROD-0178",
+    "order_date": "2024-02-29",
+    "quantity": 6,
+    "amount": 705.13,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00261",
+    "customer_id": "CUST-0021",
+    "product_id": "PROD-0052",
+    "order_date": "2024-01-30",
+    "quantity": 1,
+    "amount": 1599.4,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00262",
+    "customer_id": "CUST-0035",
+    "product_id": "PROD-0089",
+    "order_date": "2024-06-05",
+    "quantity": 3,
+    "amount": 227.87,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00263",
+    "customer_id": "CUST-0077",
+    "product_id": "PROD-0165",
+    "order_date": "2024-04-21",
+    "quantity": 10,
+    "amount": 55.45,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00264",
+    "customer_id": "CUST-0102",
+    "product_id": "PROD-0123",
+    "order_date": "2024-01-10",
+    "quantity": 5,
+    "amount": 194.03,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00265",
+    "customer_id": "CUST-0296",
+    "product_id": "PROD-0107",
+    "order_date": "2024-06-01",
+    "quantity": 8,
+    "amount": 1824.19,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00266",
+    "customer_id": "CUST-0025",
+    "product_id": "PROD-0163",
+    "order_date": "2024-09-22",
+    "quantity": 3,
+    "amount": 298.92,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00267",
+    "customer_id": "CUST-0072",
+    "product_id": "PROD-0014",
+    "order_date": "2024-06-20",
+    "quantity": 2,
+    "amount": 826.12,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00268",
+    "customer_id": "CUST-0093",
+    "order_date": "2024-09-09",
+    "quantity": 2,
+    "amount": 217.97,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00269",
+    "customer_id": "CUST-0102",
+    "product_id": "PROD-0160",
+    "order_date": "2024-05-29",
+    "quantity": 4,
+    "amount": 1865.48,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00270",
+    "customer_id": "CUST-0234",
+    "product_id": "PROD-0167",
+    "order_date": "2024-05-25",
+    "quantity": 5,
+    "amount": 1324.07,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00271",
+    "customer_id": "CUST-0012",
+    "product_id": "PROD-0143",
+    "order_date": "2024-12-30",
+    "quantity": 7,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00272",
+    "customer_id": "CUST-0077",
+    "order_date": "2024-09-09",
+    "quantity": 5,
+    "amount": 1964.15,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00273",
+    "customer_id": "CUST-0180",
+    "product_id": "PROD-0185",
+    "order_date": "2024-02-20",
+    "quantity": 7,
+    "amount": 1989.19,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00274",
+    "customer_id": "CUST-0292",
+    "product_id": "PROD-0153",
+    "order_date": "2024-12-09",
+    "quantity": 6,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00275",
+    "customer_id": "CUST-0233",
+    "product_id": "PROD-0031",
+    "order_date": "2024-04-20",
+    "quantity": 3,
+    "amount": 465.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00276",
+    "customer_id": "CUST-0067",
+    "product_id": "PROD-0055",
+    "order_date": "2024-10-28",
+    "quantity": 1,
+    "amount": 780.86,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00277",
+    "customer_id": "CUST-0028",
+    "product_id": "PROD-0109",
+    "order_date": "2024-06-04",
+    "quantity": 2,
+    "amount": 1980.3,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00278",
+    "product_id": "PROD-0114",
+    "order_date": "2024-03-11",
+    "quantity": 2,
+    "amount": 341.04,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00279",
+    "customer_id": "CUST-0272",
+    "product_id": "PROD-0167",
+    "order_date": "2024-09-01",
+    "quantity": 2,
+    "amount": 1721.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00280",
+    "customer_id": "CUST-0147",
+    "order_date": "2024-12-29",
+    "quantity": 4,
+    "amount": 451.46,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00281",
+    "customer_id": "CUST-0232",
+    "product_id": "PROD-0095",
+    "order_date": "2024-10-28",
+    "quantity": 7,
+    "amount": 1133.21,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00282",
+    "customer_id": "CUST-0218",
+    "product_id": "PROD-0045",
+    "order_date": "2024-06-24",
+    "quantity": 4,
+    "amount": 750.22,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00283",
+    "customer_id": "CUST-0057",
+    "product_id": "PROD-0012",
+    "order_date": "2024-03-27",
+    "quantity": 9,
+    "amount": 874.03,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00284",
+    "customer_id": "CUST-0212",
+    "product_id": "PROD-0142",
+    "order_date": "2024-02-10",
+    "quantity": 4,
+    "amount": 63.02,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00285",
+    "customer_id": "CUST-0022",
+    "product_id": "PROD-0140",
+    "order_date": "2024-03-29",
+    "quantity": 1,
+    "amount": 853.37,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00286",
+    "customer_id": "CUST-0056",
+    "product_id": "PROD-0088",
+    "order_date": "2024-11-29",
+    "quantity": 1,
+    "amount": 1189.57,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00287",
+    "customer_id": "CUST-0118",
+    "product_id": "PROD-0086",
+    "order_date": "2024-06-26",
+    "quantity": 2,
+    "amount": 117.23,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00288",
+    "product_id": "PROD-0103",
+    "order_date": "2024-05-23",
+    "quantity": 3,
+    "amount": 989.15,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00289",
+    "customer_id": "CUST-0271",
+    "product_id": "PROD-0174",
+    "order_date": "2024-10-11",
+    "quantity": 6,
+    "amount": 1068.07,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00290",
+    "customer_id": "CUST-0003",
+    "product_id": "PROD-0086",
+    "order_date": "2024-01-18",
+    "quantity": 4,
+    "amount": 249.79,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00291",
+    "customer_id": "CUST-0226",
+    "product_id": "PROD-0066",
+    "order_date": "2024-04-23",
+    "quantity": 7,
+    "amount": 1646.95,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00292",
+    "customer_id": "CUST-0071",
+    "product_id": "PROD-0180",
+    "order_date": "2024-07-25",
+    "quantity": 8,
+    "amount": 1053.99,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00293",
+    "customer_id": "CUST-0170",
+    "product_id": "PROD-0161",
+    "order_date": "2024-12-01",
+    "quantity": 10,
+    "amount": 628.1,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00294",
+    "customer_id": "CUST-0064",
+    "product_id": "PROD-0065",
+    "order_date": "2024-12-23",
+    "quantity": 1,
+    "amount": 1336.41,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00295",
+    "customer_id": "CUST-0289",
+    "product_id": "PROD-0194",
+    "order_date": "2024-02-19",
+    "quantity": 5,
+    "amount": 1642.89,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00296",
+    "customer_id": "CUST-0022",
+    "order_date": "2024-10-28",
+    "quantity": 10,
+    "amount": 1571.07,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00297",
+    "customer_id": "CUST-0203",
+    "product_id": "PROD-0156",
+    "order_date": "2024-04-11",
+    "quantity": 9,
+    "amount": 1859.23,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00298",
+    "customer_id": "CUST-0213",
+    "product_id": "PROD-0098",
+    "order_date": "2024-03-14",
+    "quantity": 10,
+    "amount": 1373.46,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00299",
+    "customer_id": "CUST-0249",
+    "product_id": "PROD-0074",
+    "order_date": "2024-07-28",
+    "quantity": 1,
+    "amount": 305.4,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00300",
+    "customer_id": "CUST-0108",
+    "product_id": "PROD-0189",
+    "order_date": "2024-12-10",
+    "quantity": 9,
+    "amount": 879.42,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00301",
+    "customer_id": "CUST-0035",
+    "product_id": "PROD-0183",
+    "order_date": "2024-03-25",
+    "quantity": 5,
+    "amount": 1615.96,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00302",
+    "customer_id": "CUST-0027",
+    "product_id": "PROD-0132",
+    "order_date": "2024-11-20",
+    "quantity": 8,
+    "amount": 436.54,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00303",
+    "customer_id": "CUST-0015",
+    "product_id": "PROD-0162",
+    "order_date": "2024-02-08",
+    "quantity": 5,
+    "amount": 1683.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00304",
+    "customer_id": "CUST-0293",
+    "product_id": "PROD-0132",
+    "order_date": "2024-07-24",
+    "quantity": 10,
+    "amount": 478.07,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00305",
+    "customer_id": "CUST-0228",
+    "product_id": "PROD-0006",
+    "order_date": "2024-02-04",
+    "quantity": 9,
+    "amount": 176.17,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00306",
+    "customer_id": "CUST-0037",
+    "product_id": "PROD-0140",
+    "order_date": "2024-10-14",
+    "quantity": 7,
+    "amount": 1632.48,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00307",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0134",
+    "order_date": "2024-09-29",
+    "quantity": 9,
+    "amount": 1894.14,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00308",
+    "customer_id": "CUST-0006",
+    "order_date": "2024-11-07",
+    "quantity": 3,
+    "amount": 880.96,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00309",
+    "customer_id": "CUST-0048",
+    "product_id": "PROD-0047",
+    "order_date": "2024-08-11",
+    "quantity": 4,
+    "amount": 951.82,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00310",
+    "customer_id": "CUST-0262",
+    "product_id": "PROD-0128",
+    "order_date": "2024-09-02",
+    "quantity": 10,
+    "amount": 1868.96,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00311",
+    "customer_id": "CUST-0201",
+    "product_id": "PROD-0149",
+    "order_date": "2024-03-14",
+    "quantity": 8,
+    "amount": 932.08,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00312",
+    "customer_id": "CUST-0046",
+    "product_id": "PROD-0149",
+    "order_date": "2024-04-29",
+    "quantity": 7,
+    "amount": 524.72,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00313",
+    "customer_id": "CUST-0146",
+    "product_id": "PROD-0173",
+    "order_date": "2024-06-27",
+    "quantity": 9,
+    "amount": 362.29,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00314",
+    "customer_id": "CUST-0204",
+    "product_id": "PROD-0047",
+    "order_date": "2024-09-15",
+    "quantity": 5,
+    "amount": 1166.26,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00315",
+    "customer_id": "CUST-0193",
+    "product_id": "PROD-0099",
+    "order_date": "2024-07-17",
+    "quantity": 9,
+    "amount": 1671.82,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00316",
+    "customer_id": "CUST-0078",
+    "product_id": "PROD-0017",
+    "order_date": "2024-07-26",
+    "quantity": 8,
+    "amount": 1028.28,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00317",
+    "product_id": "PROD-0162",
+    "order_date": "2024-12-06",
+    "quantity": 7,
+    "amount": 1164.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00318",
+    "customer_id": "CUST-0205",
+    "order_date": "2024-08-06",
+    "quantity": 9,
+    "amount": 539.18,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00319",
+    "customer_id": "CUST-0270",
+    "product_id": "PROD-0114",
+    "order_date": "2024-09-13",
+    "quantity": 10,
+    "amount": 964.25,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00320",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0151",
+    "order_date": "2024-08-28",
+    "quantity": 4,
+    "amount": 156.97,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00321",
+    "product_id": "PROD-0060",
+    "order_date": "2024-07-28",
+    "quantity": 4,
+    "amount": 1432.32,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00322",
+    "customer_id": "CUST-0131",
+    "product_id": "PROD-0083",
+    "order_date": "2024-10-23",
+    "quantity": 9,
+    "amount": 97.14,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00323",
+    "customer_id": "CUST-0143",
+    "product_id": "PROD-0193",
+    "order_date": "2024-03-28",
+    "quantity": 5,
+    "amount": 727.03,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00324",
+    "customer_id": "CUST-0149",
+    "product_id": "PROD-0071",
+    "order_date": "2024-06-03",
+    "quantity": 1,
+    "amount": 1747.35,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00325",
+    "customer_id": "CUST-0034",
+    "product_id": "PROD-0198",
+    "order_date": "2024-12-10",
+    "quantity": 9,
+    "amount": 1794.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00326",
+    "customer_id": "CUST-0002",
+    "product_id": "PROD-0103",
+    "order_date": "2024-04-21",
+    "quantity": 8,
+    "amount": 1097.94,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00327",
+    "customer_id": "CUST-0054",
+    "product_id": "PROD-0058",
+    "order_date": "2024-08-11",
+    "quantity": 6,
+    "amount": 1038.77,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00328",
+    "customer_id": "CUST-0276",
+    "product_id": "PROD-0159",
+    "order_date": "2024-04-25",
+    "quantity": 4,
+    "amount": 1236.77,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00329",
+    "customer_id": "CUST-0196",
+    "product_id": "PROD-0146",
+    "order_date": "2024-09-21",
+    "quantity": 5,
+    "amount": 1861.32,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00330",
+    "customer_id": "CUST-0026",
+    "product_id": "PROD-0029",
+    "order_date": "2024-09-03",
+    "quantity": 2,
+    "amount": 1609.12,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00331",
+    "customer_id": "CUST-0127",
+    "order_date": "2024-06-13",
+    "quantity": 7,
+    "amount": 1989.42,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00332",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0059",
+    "order_date": "2024-09-20",
+    "quantity": 10,
+    "amount": 1368.7,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00333",
+    "customer_id": "CUST-0065",
+    "product_id": "PROD-0026",
+    "order_date": "2024-09-04",
+    "quantity": 9,
+    "amount": 504.62,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00334",
+    "customer_id": "CUST-0294",
+    "product_id": "PROD-0078",
+    "order_date": "2024-06-26",
+    "quantity": 3,
+    "amount": 107.81,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00335",
+    "customer_id": "CUST-0141",
+    "product_id": "PROD-0190",
+    "order_date": "2024-04-17",
+    "quantity": 9,
+    "amount": 1997.29,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00336",
+    "customer_id": "CUST-0008",
+    "product_id": "PROD-0080",
+    "order_date": "2024-07-08",
+    "quantity": 6,
+    "amount": 531.64,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00337",
+    "customer_id": "CUST-0158",
+    "product_id": "PROD-0197",
+    "order_date": "2024-04-28",
+    "quantity": 6,
+    "amount": 1146.71,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00338",
+    "customer_id": "CUST-0190",
+    "product_id": "PROD-0067",
+    "order_date": "2024-04-24",
+    "quantity": 7,
+    "amount": 270.4,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00339",
+    "customer_id": "CUST-0149",
+    "product_id": "PROD-0014",
+    "order_date": "2024-11-04",
+    "quantity": 2,
+    "amount": 679.65,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00340",
+    "customer_id": "CUST-0218",
+    "product_id": "PROD-0042",
+    "order_date": "2024-08-16",
+    "quantity": 3,
+    "amount": 28.22,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00341",
+    "customer_id": "CUST-0245",
+    "product_id": "PROD-0178",
+    "order_date": "2024-10-19",
+    "quantity": 8,
+    "amount": 862.08,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00342",
+    "customer_id": "CUST-0091",
+    "product_id": "PROD-0072",
+    "order_date": "2024-08-24",
+    "quantity": 2,
+    "amount": 216.28,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00343",
+    "customer_id": "CUST-0265",
+    "order_date": "2024-06-28",
+    "quantity": 7,
+    "amount": 1071.48,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00344",
+    "customer_id": "CUST-0265",
+    "product_id": "PROD-0102",
+    "order_date": "2024-02-04",
+    "quantity": 8,
+    "amount": 954.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00345",
+    "customer_id": "CUST-0184",
+    "product_id": "PROD-0114",
+    "order_date": "2024-04-25",
+    "quantity": 1,
+    "amount": 1159.9,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00346",
+    "customer_id": "CUST-0218",
+    "product_id": "PROD-0020",
+    "order_date": "2024-02-13",
+    "quantity": 3,
+    "amount": 1706.96,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00347",
+    "customer_id": "CUST-0246",
+    "product_id": "PROD-0088",
+    "order_date": "2024-09-07",
+    "quantity": 4,
+    "amount": 1473.48,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00348",
+    "customer_id": "CUST-0180",
+    "product_id": "PROD-0163",
+    "order_date": "2024-05-26",
+    "quantity": 3,
+    "amount": 927.8,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00349",
+    "customer_id": "CUST-0120",
+    "product_id": "PROD-0129",
+    "order_date": "2024-04-21",
+    "quantity": 6,
+    "amount": 1346.78,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00350",
+    "customer_id": "CUST-0220",
+    "product_id": "PROD-0066",
+    "order_date": "2024-04-15",
+    "quantity": 5,
+    "amount": 72.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00351",
+    "customer_id": "CUST-0040",
+    "product_id": "PROD-0029",
+    "order_date": "2024-12-16",
+    "quantity": 3,
+    "amount": 1692.56,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00352",
+    "customer_id": "CUST-0044",
+    "product_id": "PROD-0116",
+    "order_date": "2024-10-10",
+    "quantity": 8,
+    "amount": 1367.52,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00353",
+    "customer_id": "CUST-0016",
+    "product_id": "PROD-0050",
+    "order_date": "2024-03-24",
+    "quantity": 9,
+    "amount": 983.68,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00354",
+    "customer_id": "CUST-0278",
+    "product_id": "PROD-0016",
+    "order_date": "2024-08-31",
+    "quantity": 2,
+    "amount": 1431.29,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00355",
+    "customer_id": "CUST-0100",
+    "product_id": "PROD-0009",
+    "order_date": "2024-12-01",
+    "quantity": 7,
+    "amount": 1432.37,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00356",
+    "customer_id": "CUST-0118",
+    "order_date": "2024-06-02",
+    "quantity": 4,
+    "amount": 540.86,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00357",
+    "customer_id": "CUST-0203",
+    "product_id": "PROD-0113",
+    "order_date": "2024-07-18",
+    "quantity": 8,
+    "amount": 1034.26,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00358",
+    "customer_id": "CUST-0131",
+    "product_id": "PROD-0172",
+    "order_date": "2024-09-15",
+    "quantity": 6,
+    "amount": 564.92,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00359",
+    "customer_id": "CUST-0244",
+    "product_id": "PROD-0155",
+    "order_date": "2024-07-07",
+    "quantity": 10,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00360",
+    "customer_id": "CUST-0064",
+    "product_id": "PROD-0038",
+    "order_date": "2024-07-18",
+    "quantity": 9,
+    "amount": 489.44,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00361",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0149",
+    "order_date": "2024-05-07",
+    "quantity": 7,
+    "amount": 1609.77,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00362",
+    "customer_id": "CUST-0162",
+    "product_id": "PROD-0124",
+    "order_date": "2024-02-13",
+    "quantity": 10,
+    "amount": 619.09,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00363",
+    "customer_id": "CUST-0120",
+    "product_id": "PROD-0010",
+    "order_date": "2024-12-03",
+    "quantity": 2,
+    "amount": 515.05,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00364",
+    "customer_id": "CUST-0068",
+    "product_id": "PROD-0053",
+    "order_date": "2024-03-31",
+    "quantity": 9,
+    "amount": 358.31,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00365",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0166",
+    "order_date": "2024-04-10",
+    "quantity": 9,
+    "amount": 310.39,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00366",
+    "customer_id": "CUST-0265",
+    "product_id": "PROD-0132",
+    "order_date": "2024-12-21",
+    "quantity": 1,
+    "amount": 1966.98,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00367",
+    "customer_id": "CUST-0008",
+    "order_date": "2024-01-01",
+    "quantity": 4,
+    "amount": 1634.27,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00368",
+    "customer_id": "CUST-0059",
+    "product_id": "PROD-0012",
+    "order_date": "2024-11-16",
+    "quantity": 1,
+    "amount": 873.6,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00369",
+    "customer_id": "CUST-0063",
+    "product_id": "PROD-0003",
+    "order_date": "2024-01-26",
+    "quantity": 9,
+    "amount": 1432.58,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00370",
+    "customer_id": "CUST-0121",
+    "product_id": "PROD-0142",
+    "order_date": "2024-06-10",
+    "quantity": 5,
+    "amount": 132.81,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00371",
+    "customer_id": "CUST-0142",
+    "product_id": "PROD-0108",
+    "order_date": "2024-03-28",
+    "quantity": 9,
+    "amount": 1574.48,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00372",
+    "product_id": "PROD-0009",
+    "order_date": "2024-04-01",
+    "quantity": 1,
+    "amount": 1665.79,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00373",
+    "customer_id": "CUST-0002",
+    "product_id": "PROD-0095",
+    "order_date": "2024-10-17",
+    "quantity": 5,
+    "amount": 1832.84,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00374",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0112",
+    "order_date": "2024-08-07",
+    "quantity": 7,
+    "amount": 669.5,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00375",
+    "customer_id": "CUST-0202",
+    "product_id": "PROD-0095",
+    "order_date": "2024-08-06",
+    "quantity": 5,
+    "amount": 1810.92,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00376",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0115",
+    "order_date": "2024-12-13",
+    "quantity": 9,
+    "amount": 1973.7,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00377",
+    "customer_id": "CUST-0241",
+    "product_id": "PROD-0011",
+    "order_date": "2024-07-09",
+    "quantity": 9,
+    "amount": 1547.13,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00378",
+    "customer_id": "CUST-0151",
+    "product_id": "PROD-0142",
+    "order_date": "2024-06-21",
+    "quantity": 3,
+    "amount": 1100.99,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00379",
+    "customer_id": "CUST-0008",
+    "product_id": "PROD-0136",
+    "order_date": "2024-01-30",
+    "quantity": 4,
+    "amount": 1217.8,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00380",
+    "customer_id": "CUST-0249",
+    "product_id": "PROD-0158",
+    "order_date": "2024-07-25",
+    "quantity": 2,
+    "amount": 950.23,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00381",
+    "customer_id": "CUST-0292",
+    "product_id": "PROD-0117",
+    "order_date": "2024-04-22",
+    "quantity": 7,
+    "amount": 1689.35,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00382",
+    "customer_id": "CUST-0184",
+    "product_id": "PROD-0117",
+    "order_date": "2024-07-14",
+    "quantity": 9,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00383",
+    "customer_id": "CUST-0003",
+    "product_id": "PROD-0195",
+    "order_date": "2024-04-17",
+    "quantity": 10,
+    "amount": 1111.06,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00384",
+    "customer_id": "CUST-0061",
+    "product_id": "PROD-0118",
+    "order_date": "2024-04-06",
+    "quantity": 8,
+    "amount": 1025.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00385",
+    "customer_id": "CUST-0095",
+    "product_id": "PROD-0020",
+    "order_date": "2024-02-05",
+    "quantity": 2,
+    "amount": 776.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00386",
+    "customer_id": "CUST-0207",
+    "product_id": "PROD-0036",
+    "order_date": "2024-03-20",
+    "quantity": 7,
+    "amount": 1221.02,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00387",
+    "customer_id": "CUST-0136",
+    "product_id": "PROD-0185",
+    "order_date": "2024-12-06",
+    "quantity": 6,
+    "amount": 904.07,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00388",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0082",
+    "order_date": "2024-05-03",
+    "quantity": 7,
+    "amount": 751.97,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00389",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0182",
+    "order_date": "2024-09-25",
+    "quantity": 10,
+    "amount": 998.92,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00390",
+    "customer_id": "CUST-0028",
+    "product_id": "PROD-0118",
+    "order_date": "2024-09-24",
+    "quantity": 3,
+    "amount": 825.92,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00391",
+    "customer_id": "CUST-0287",
+    "product_id": "PROD-0157",
+    "order_date": "2024-01-07",
+    "quantity": 6,
+    "amount": 1011.17,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00392",
+    "customer_id": "CUST-0265",
+    "product_id": "PROD-0047",
+    "order_date": "2024-02-03",
+    "quantity": 3,
+    "amount": 1045.14,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00393",
+    "customer_id": "CUST-0278",
+    "product_id": "PROD-0198",
+    "order_date": "2024-09-24",
+    "quantity": 6,
+    "amount": 154.25,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00394",
+    "customer_id": "CUST-0295",
+    "product_id": "PROD-0096",
+    "order_date": "2024-10-11",
+    "quantity": 1,
+    "amount": 192.02,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00395",
+    "customer_id": "CUST-0219",
+    "product_id": "PROD-0021",
+    "order_date": "2024-09-10",
+    "quantity": 1,
+    "amount": 636.82,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00396",
+    "customer_id": "CUST-0070",
+    "product_id": "PROD-0052",
+    "order_date": "2024-12-28",
+    "quantity": 1,
+    "amount": 1643.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00397",
+    "customer_id": "CUST-0248",
+    "product_id": "PROD-0066",
+    "order_date": "2024-01-18",
+    "quantity": 2,
+    "amount": 19.16,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00398",
+    "customer_id": "CUST-0073",
+    "product_id": "PROD-0146",
+    "order_date": "2024-06-10",
+    "quantity": 9,
+    "amount": 461.74,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00399",
+    "customer_id": "CUST-0132",
+    "product_id": "PROD-0072",
+    "order_date": "2024-01-27",
+    "quantity": 8,
+    "amount": 695.78,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00400",
+    "customer_id": "CUST-0104",
+    "product_id": "PROD-0080",
+    "order_date": "2024-01-20",
+    "quantity": 9,
+    "amount": 1955.03,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00401",
+    "customer_id": "CUST-0079",
+    "product_id": "PROD-0091",
+    "order_date": "2024-04-28",
+    "quantity": 9,
+    "amount": 671.26,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00402",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0113",
+    "order_date": "2024-08-11",
+    "quantity": 5,
+    "amount": 434.54,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00403",
+    "customer_id": "CUST-0031",
+    "product_id": "PROD-0104",
+    "order_date": "2024-03-22",
+    "quantity": 5,
+    "amount": 847.15,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00404",
+    "customer_id": "CUST-0129",
+    "product_id": "PROD-0077",
+    "order_date": "2024-02-10",
+    "quantity": 9,
+    "amount": 1979.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00405",
+    "customer_id": "CUST-0153",
+    "product_id": "PROD-0104",
+    "order_date": "2024-04-07",
+    "quantity": 3,
+    "amount": 771.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00406",
+    "customer_id": "CUST-0202",
+    "product_id": "PROD-0093",
+    "order_date": "2024-06-29",
+    "quantity": 8,
+    "amount": 1412.33,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00407",
+    "customer_id": "CUST-0005",
+    "product_id": "PROD-0153",
+    "order_date": "2024-07-01",
+    "quantity": 1,
+    "amount": 1133.5,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00408",
+    "customer_id": "CUST-0159",
+    "product_id": "PROD-0188",
+    "order_date": "2024-03-28",
+    "quantity": 1,
+    "amount": 1261.6,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00409",
+    "customer_id": "CUST-0237",
+    "product_id": "PROD-0200",
+    "order_date": "2024-06-10",
+    "quantity": 9,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00410",
+    "customer_id": "CUST-0228",
+    "product_id": "PROD-0175",
+    "order_date": "2024-06-27",
+    "quantity": 7,
+    "amount": 1612.83,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00411",
+    "customer_id": "CUST-0162",
+    "product_id": "PROD-0069",
+    "order_date": "2024-10-03",
+    "quantity": 2,
+    "amount": 1839.56,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00412",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0145",
+    "order_date": "2024-09-13",
+    "quantity": 6,
+    "amount": 881.1,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00413",
+    "customer_id": "CUST-0057",
+    "product_id": "PROD-0087",
+    "order_date": "2024-05-02",
+    "quantity": 4,
+    "amount": 167.09,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00414",
+    "customer_id": "CUST-0174",
+    "product_id": "PROD-0009",
+    "order_date": "2024-04-17",
+    "quantity": 8,
+    "amount": 885.91,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00415",
+    "customer_id": "CUST-0238",
+    "product_id": "PROD-0153",
+    "order_date": "2024-12-27",
+    "quantity": 9,
+    "amount": 1690.6,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00416",
+    "customer_id": "CUST-0034",
+    "product_id": "PROD-0013",
+    "order_date": "2024-12-13",
+    "quantity": 1,
+    "amount": 1827.78,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00417",
+    "customer_id": "CUST-0007",
+    "product_id": "PROD-0053",
+    "order_date": "2024-02-17",
+    "quantity": 10,
+    "amount": 1547.99,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00418",
+    "customer_id": "CUST-0260",
+    "product_id": "PROD-0157",
+    "order_date": "2024-04-01",
+    "quantity": 5,
+    "amount": 862.53,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00419",
+    "customer_id": "CUST-0173",
+    "product_id": "PROD-0158",
+    "order_date": "2024-07-31",
+    "quantity": 10,
+    "amount": 1981.07,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00420",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0088",
+    "order_date": "2024-10-12",
+    "quantity": 3,
+    "amount": 1819.51,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00421",
+    "customer_id": "CUST-0296",
+    "product_id": "PROD-0004",
+    "order_date": "2024-10-31",
+    "quantity": 1,
+    "amount": 1143.1,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00422",
+    "customer_id": "CUST-0199",
+    "order_date": "2024-09-20",
+    "quantity": 8,
+    "amount": 156.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00423",
+    "customer_id": "CUST-0065",
+    "product_id": "PROD-0184",
+    "order_date": "2024-08-18",
+    "quantity": 4,
+    "amount": 1006.9,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00424",
+    "customer_id": "CUST-0011",
+    "product_id": "PROD-0001",
+    "order_date": "2024-05-26",
+    "quantity": 7,
+    "amount": 1725.16,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00425",
+    "customer_id": "CUST-0083",
+    "product_id": "PROD-0163",
+    "order_date": "2024-05-19",
+    "quantity": 6,
+    "amount": 26.02,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00426",
+    "customer_id": "CUST-0201",
+    "product_id": "PROD-0048",
+    "order_date": "2024-12-22",
+    "quantity": 5,
+    "amount": 268.72,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00427",
+    "customer_id": "CUST-0294",
+    "product_id": "PROD-0180",
+    "order_date": "2024-04-21",
+    "quantity": 3,
+    "amount": 1326.37,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00428",
+    "customer_id": "CUST-0017",
+    "product_id": "PROD-0147",
+    "order_date": "2024-10-03",
+    "quantity": 1,
+    "amount": 1477.09,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00429",
+    "customer_id": "CUST-0277",
+    "product_id": "PROD-0143",
+    "order_date": "2024-10-07",
+    "quantity": 7,
+    "amount": 21.18,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00430",
+    "customer_id": "CUST-0228",
+    "order_date": "2024-03-30",
+    "quantity": 3,
+    "amount": 774.21,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00431",
+    "customer_id": "CUST-0289",
+    "product_id": "PROD-0143",
+    "order_date": "2024-05-13",
+    "quantity": 9,
+    "amount": 674.83,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00432",
+    "customer_id": "CUST-0203",
+    "product_id": "PROD-0012",
+    "order_date": "2024-02-15",
+    "quantity": 4,
+    "amount": 630.25,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00433",
+    "customer_id": "CUST-0073",
+    "product_id": "PROD-0118",
+    "order_date": "2024-08-13",
+    "quantity": 6,
+    "amount": 1770.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00434",
+    "customer_id": "CUST-0065",
+    "product_id": "PROD-0001",
+    "order_date": "2024-11-20",
+    "quantity": 8,
+    "amount": 1392.86,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00435",
+    "customer_id": "CUST-0221",
+    "product_id": "PROD-0180",
+    "order_date": "2024-05-02",
+    "quantity": 3,
+    "amount": 370.06,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00436",
+    "product_id": "PROD-0032",
+    "order_date": "2024-01-22",
+    "quantity": 9,
+    "amount": 1814.74,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00437",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0129",
+    "order_date": "2024-01-13",
+    "quantity": 7,
+    "amount": 873.13,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00438",
+    "customer_id": "CUST-0238",
+    "product_id": "PROD-0177",
+    "order_date": "2024-03-08",
+    "quantity": 8,
+    "amount": 1142.26,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00439",
+    "customer_id": "CUST-0174",
+    "product_id": "PROD-0061",
+    "order_date": "2024-07-11",
+    "quantity": 8,
+    "amount": 1503.32,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00440",
+    "customer_id": "CUST-0080",
+    "product_id": "PROD-0131",
+    "order_date": "2024-02-01",
+    "quantity": 10,
+    "amount": 1221.23,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00441",
+    "customer_id": "CUST-0050",
+    "product_id": "PROD-0132",
+    "order_date": "2024-01-02",
+    "quantity": 3,
+    "amount": 1733.8,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00442",
+    "customer_id": "CUST-0275",
+    "product_id": "PROD-0033",
+    "order_date": "2024-08-05",
+    "quantity": 4,
+    "amount": 1233.93,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00443",
+    "customer_id": "CUST-0143",
+    "product_id": "PROD-0168",
+    "order_date": "2024-02-16",
+    "quantity": 4,
+    "amount": 979.68,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00444",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0148",
+    "order_date": "2024-11-28",
+    "quantity": 10,
+    "amount": 848.71,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00445",
+    "customer_id": "CUST-0107",
+    "product_id": "PROD-0013",
+    "order_date": "2024-11-09",
+    "quantity": 5,
+    "amount": 263.89,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00446",
+    "customer_id": "CUST-0066",
+    "product_id": "PROD-0179",
+    "order_date": "2024-03-07",
+    "quantity": 2,
+    "amount": 1001.07,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00447",
+    "product_id": "PROD-0086",
+    "order_date": "2024-07-04",
+    "quantity": 1,
+    "amount": 1011.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00448",
+    "customer_id": "CUST-0119",
+    "product_id": "PROD-0113",
+    "order_date": "2024-02-12",
+    "quantity": 8,
+    "amount": 695.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00449",
+    "customer_id": "CUST-0037",
+    "product_id": "PROD-0176",
+    "order_date": "2024-12-02",
+    "quantity": 1,
+    "amount": 272.72,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00450",
+    "customer_id": "CUST-0194",
+    "product_id": "PROD-0156",
+    "order_date": "2024-09-07",
+    "quantity": 1,
+    "amount": 944.66,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00451",
+    "customer_id": "CUST-0015",
+    "product_id": "PROD-0068",
+    "order_date": "2024-08-31",
+    "quantity": 4,
+    "amount": 1888.78,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00452",
+    "customer_id": "CUST-0078",
+    "product_id": "PROD-0146",
+    "order_date": "2024-02-15",
+    "quantity": 2,
+    "amount": 789.85,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00453",
+    "customer_id": "CUST-0286",
+    "product_id": "PROD-0095",
+    "order_date": "2024-04-07",
+    "quantity": 7,
+    "amount": 740.12,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00454",
+    "customer_id": "CUST-0202",
+    "product_id": "PROD-0040",
+    "order_date": "2024-07-09",
+    "quantity": 2,
+    "amount": 772.5,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00455",
+    "customer_id": "CUST-0131",
+    "product_id": "PROD-0077",
+    "order_date": "2024-07-01",
+    "quantity": 1,
+    "amount": 1559.82,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00456",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0107",
+    "order_date": "2024-01-28",
+    "quantity": 6,
+    "amount": 1437.39,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00457",
+    "customer_id": "CUST-0198",
+    "product_id": "PROD-0035",
+    "order_date": "2024-10-26",
+    "quantity": 7,
+    "amount": 1694.55,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00458",
+    "customer_id": "CUST-0071",
+    "product_id": "PROD-0190",
+    "order_date": "2024-12-02",
+    "quantity": 6,
+    "amount": 1573.8,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00459",
+    "customer_id": "CUST-0263",
+    "product_id": "PROD-0163",
+    "order_date": "2024-04-16",
+    "quantity": 1,
+    "amount": 1361.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00460",
+    "customer_id": "CUST-0209",
+    "product_id": "PROD-0038",
+    "order_date": "2024-12-06",
+    "quantity": 4,
+    "amount": 1482.41,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00461",
+    "customer_id": "CUST-0103",
+    "product_id": "PROD-0144",
+    "order_date": "2024-01-01",
+    "quantity": 6,
+    "amount": 534.7,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00462",
+    "customer_id": "CUST-0096",
+    "product_id": "PROD-0094",
+    "order_date": "2024-03-30",
+    "quantity": 1,
+    "amount": 1895.0,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00463",
+    "customer_id": "CUST-0124",
+    "product_id": "PROD-0020",
+    "order_date": "2024-12-07",
+    "quantity": 2,
+    "amount": 1619.74,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00464",
+    "customer_id": "CUST-0137",
+    "product_id": "PROD-0095",
+    "order_date": "2024-07-30",
+    "quantity": 8,
+    "amount": 753.99,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00465",
+    "customer_id": "CUST-0233",
+    "product_id": "PROD-0103",
+    "order_date": "2024-10-28",
+    "quantity": 10,
+    "amount": 668.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00466",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0062",
+    "order_date": "2024-09-24",
+    "quantity": 7,
+    "amount": 1894.51,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00467",
+    "customer_id": "CUST-0033",
+    "product_id": "PROD-0111",
+    "order_date": "2024-08-01",
+    "quantity": 4,
+    "amount": 1924.93,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00468",
+    "customer_id": "CUST-0005",
+    "product_id": "PROD-0147",
+    "order_date": "2024-01-25",
+    "quantity": 6,
+    "amount": 1075.62,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00469",
+    "customer_id": "CUST-0095",
+    "product_id": "PROD-0195",
+    "order_date": "2024-09-12",
+    "quantity": 7,
+    "amount": 1631.38,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00470",
+    "customer_id": "CUST-0229",
+    "product_id": "PROD-0047",
+    "order_date": "2024-06-01",
+    "quantity": 2,
+    "amount": 611.15,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00471",
+    "customer_id": "CUST-0061",
+    "product_id": "PROD-0069",
+    "order_date": "2024-01-11",
+    "quantity": 3,
+    "amount": 486.8,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00472",
+    "customer_id": "CUST-0299",
+    "product_id": "PROD-0051",
+    "order_date": "2024-03-13",
+    "quantity": 4,
+    "amount": 1304.82,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00473",
+    "customer_id": "CUST-0110",
+    "product_id": "PROD-0184",
+    "order_date": "2024-03-06",
+    "quantity": 1,
+    "amount": 1773.4,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00474",
+    "customer_id": "CUST-0010",
+    "product_id": "PROD-0008",
+    "order_date": "2024-03-11",
+    "quantity": 9,
+    "amount": 1922.49,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00475",
+    "customer_id": "CUST-0073",
+    "product_id": "PROD-0031",
+    "order_date": "2024-02-03",
+    "quantity": 2,
+    "amount": 1840.31,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00476",
+    "customer_id": "CUST-0108",
+    "product_id": "PROD-0093",
+    "order_date": "2024-09-19",
+    "quantity": 5,
+    "amount": 643.49,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00477",
+    "customer_id": "CUST-0256",
+    "product_id": "PROD-0013",
+    "order_date": "2024-01-04",
+    "quantity": 2,
+    "amount": 526.93,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00478",
+    "customer_id": "CUST-0211",
+    "product_id": "PROD-0088",
+    "order_date": "2024-12-24",
+    "quantity": 3,
+    "amount": 1386.09,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00479",
+    "customer_id": "CUST-0209",
+    "product_id": "PROD-0049",
+    "order_date": "2024-05-02",
+    "quantity": 4,
+    "amount": 1367.12,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00480",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0040",
+    "order_date": "2024-01-06",
+    "quantity": 8,
+    "amount": 1850.75,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00481",
+    "customer_id": "CUST-0078",
+    "product_id": "PROD-0124",
+    "order_date": "2024-06-09",
+    "quantity": 3,
+    "amount": 82.37,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00482",
+    "customer_id": "CUST-0014",
+    "product_id": "PROD-0155",
+    "order_date": "2024-05-03",
+    "quantity": 5,
+    "amount": 248.63,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00483",
+    "customer_id": "CUST-0271",
+    "product_id": "PROD-0161",
+    "order_date": "2024-02-01",
+    "quantity": 2,
+    "amount": 1528.5,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00484",
+    "customer_id": "CUST-0180",
+    "product_id": "PROD-0182",
+    "order_date": "2024-10-29",
+    "quantity": 3,
+    "amount": 1248.64,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00485",
+    "customer_id": "CUST-0249",
+    "product_id": "PROD-0064",
+    "order_date": "2024-12-21",
+    "quantity": 6,
+    "amount": 1155.47,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00486",
+    "customer_id": "CUST-0076",
+    "product_id": "PROD-0044",
+    "order_date": "2024-12-21",
+    "quantity": 3,
+    "amount": 1819.99,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00487",
+    "customer_id": "CUST-0090",
+    "product_id": "PROD-0001",
+    "order_date": "2024-07-13",
+    "quantity": 5,
+    "amount": 1788.31,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00488",
+    "customer_id": "CUST-0116",
+    "product_id": "PROD-0034",
+    "order_date": "2024-05-31",
+    "quantity": 4,
+    "amount": 1565.9,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00489",
+    "customer_id": "CUST-0026",
+    "product_id": "PROD-0142",
+    "order_date": "2024-01-05",
+    "quantity": 8,
+    "amount": 192.36,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00490",
+    "customer_id": "CUST-0082",
+    "order_date": "2024-03-05",
+    "quantity": 7,
+    "amount": 1531.34,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00491",
+    "customer_id": "CUST-0284",
+    "product_id": "PROD-0057",
+    "order_date": "2024-02-09",
+    "quantity": 9,
+    "amount": 1293.16,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00492",
+    "customer_id": "CUST-0223",
+    "product_id": "PROD-0182",
+    "order_date": "2024-10-21",
+    "quantity": 5,
+    "amount": 1335.78,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00493",
+    "customer_id": "CUST-0068",
+    "product_id": "PROD-0038",
+    "order_date": "2024-07-12",
+    "quantity": 4,
+    "amount": 1509.97,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00494",
+    "customer_id": "CUST-0261",
+    "product_id": "PROD-0005",
+    "order_date": "2024-04-03",
+    "quantity": 2,
+    "amount": 1905.05,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00495",
+    "customer_id": "CUST-0095",
+    "product_id": "PROD-0046",
+    "order_date": "2024-12-06",
+    "quantity": 6,
+    "amount": 1437.54,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00496",
+    "customer_id": "CUST-0026",
+    "product_id": "PROD-0100",
+    "order_date": "2024-10-20",
+    "quantity": 4,
+    "amount": 430.02,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00497",
+    "customer_id": "CUST-0059",
+    "product_id": "PROD-0137",
+    "order_date": "2024-08-02",
+    "quantity": 1,
+    "amount": 142.67,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00498",
+    "customer_id": "CUST-0162",
+    "product_id": "PROD-0059",
+    "order_date": "2024-08-12",
+    "quantity": 9,
+    "amount": 22.56,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00499",
+    "customer_id": "CUST-0037",
+    "product_id": "PROD-0057",
+    "order_date": "2024-12-24",
+    "quantity": 7,
+    "amount": 1778.07,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00500",
+    "customer_id": "CUST-0243",
+    "product_id": "PROD-0169",
+    "order_date": "2024-12-11",
+    "quantity": 6,
+    "amount": 466.18,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00501",
+    "customer_id": "CUST-0292",
+    "product_id": "PROD-0019",
+    "order_date": "2024-08-15",
+    "quantity": 3,
+    "amount": 643.66,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00502",
+    "customer_id": "CUST-0290",
+    "product_id": "PROD-0197",
+    "order_date": "2024-06-07",
+    "quantity": 6,
+    "amount": 153.32,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00503",
+    "customer_id": "CUST-0109",
+    "product_id": "PROD-0152",
+    "order_date": "2024-12-17",
+    "quantity": 6,
+    "amount": 1188.93,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00504",
+    "product_id": "PROD-0065",
+    "order_date": "2024-06-24",
+    "quantity": 3,
+    "amount": 1624.29,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00505",
+    "customer_id": "CUST-0046",
+    "product_id": "PROD-0039",
+    "order_date": "2024-11-14",
+    "quantity": 5,
+    "amount": 201.23,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00506",
+    "customer_id": "CUST-0291",
+    "product_id": "PROD-0166",
+    "order_date": "2024-02-28",
+    "quantity": 8,
+    "amount": 930.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00507",
+    "customer_id": "CUST-0248",
+    "product_id": "PROD-0060",
+    "order_date": "2024-07-05",
+    "quantity": 2,
+    "amount": 858.46,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00508",
+    "customer_id": "CUST-0015",
+    "product_id": "PROD-0118",
+    "order_date": "2024-10-05",
+    "quantity": 6,
+    "amount": 1353.15,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00509",
+    "customer_id": "CUST-0107",
+    "product_id": "PROD-0162",
+    "order_date": "2024-10-11",
+    "quantity": 10,
+    "amount": 711.31,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00510",
+    "customer_id": "CUST-0196",
+    "product_id": "PROD-0085",
+    "order_date": "2024-04-01",
+    "quantity": 5,
+    "amount": 1263.63,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00511",
+    "customer_id": "CUST-0064",
+    "product_id": "PROD-0038",
+    "order_date": "2024-07-17",
+    "quantity": 1,
+    "amount": 371.56,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00512",
+    "customer_id": "CUST-0194",
+    "product_id": "PROD-0070",
+    "order_date": "2024-11-21",
+    "quantity": 5,
+    "amount": 977.72,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00513",
+    "customer_id": "CUST-0216",
+    "product_id": "PROD-0144",
+    "order_date": "2024-12-17",
+    "quantity": 8,
+    "amount": 12.37,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00514",
+    "customer_id": "CUST-0230",
+    "product_id": "PROD-0152",
+    "order_date": "2024-07-11",
+    "quantity": 8,
+    "amount": 602.51,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00515",
+    "product_id": "PROD-0177",
+    "order_date": "2024-09-18",
+    "quantity": 1,
+    "amount": 1782.15,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00516",
+    "customer_id": "CUST-0241",
+    "product_id": "PROD-0051",
+    "order_date": "2024-03-11",
+    "quantity": 1,
+    "amount": 1401.07,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00517",
+    "customer_id": "CUST-0226",
+    "product_id": "PROD-0021",
+    "order_date": "2024-08-13",
+    "quantity": 2,
+    "amount": 1926.14,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00518",
+    "customer_id": "CUST-0106",
+    "product_id": "PROD-0013",
+    "order_date": "2024-11-25",
+    "quantity": 6,
+    "amount": 453.25,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00519",
+    "customer_id": "CUST-0237",
+    "product_id": "PROD-0106",
+    "order_date": "2024-06-18",
+    "quantity": 4,
+    "amount": 1062.74,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00520",
+    "customer_id": "CUST-0287",
+    "product_id": "PROD-0146",
+    "order_date": "2024-01-11",
+    "quantity": 6,
+    "amount": 1833.17,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00521",
+    "customer_id": "CUST-0170",
+    "product_id": "PROD-0193",
+    "order_date": "2024-04-30",
+    "quantity": 5,
+    "amount": 604.09,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00522",
+    "customer_id": "CUST-0157",
+    "product_id": "PROD-0157",
+    "order_date": "2024-12-13",
+    "quantity": 2,
+    "amount": 1573.27,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00523",
+    "customer_id": "CUST-0133",
+    "product_id": "PROD-0071",
+    "order_date": "2024-07-18",
+    "quantity": 10,
+    "amount": 1669.23,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00524",
+    "customer_id": "CUST-0288",
+    "product_id": "PROD-0044",
+    "order_date": "2024-10-22",
+    "quantity": 3,
+    "amount": 44.18,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00525",
+    "customer_id": "CUST-0112",
+    "product_id": "PROD-0148",
+    "order_date": "2024-04-04",
+    "quantity": 9,
+    "amount": 1449.86,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00526",
+    "customer_id": "CUST-0054",
+    "product_id": "PROD-0003",
+    "order_date": "2024-11-12",
+    "quantity": 10,
+    "amount": 505.86,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00527",
+    "customer_id": "CUST-0155",
+    "product_id": "PROD-0133",
+    "order_date": "2024-10-07",
+    "quantity": 6,
+    "amount": 963.07,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00528",
+    "customer_id": "CUST-0068",
+    "order_date": "2024-11-16",
+    "quantity": 3,
+    "amount": 1602.7,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00529",
+    "product_id": "PROD-0038",
+    "order_date": "2024-01-11",
+    "quantity": 10,
+    "amount": 769.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00530",
+    "customer_id": "CUST-0059",
+    "product_id": "PROD-0053",
+    "order_date": "2024-05-08",
+    "quantity": 8,
+    "amount": 222.21,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00531",
+    "customer_id": "CUST-0299",
+    "product_id": "PROD-0087",
+    "order_date": "2024-07-23",
+    "quantity": 8,
+    "amount": 388.73,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00532",
+    "customer_id": "CUST-0134",
+    "product_id": "PROD-0181",
+    "order_date": "2024-08-28",
+    "quantity": 6,
+    "amount": 1889.32,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00533",
+    "customer_id": "CUST-0115",
+    "product_id": "PROD-0139",
+    "order_date": "2024-07-30",
+    "quantity": 9,
+    "amount": 178.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00534",
+    "customer_id": "CUST-0070",
+    "product_id": "PROD-0009",
+    "order_date": "2024-11-09",
+    "quantity": 4,
+    "amount": 323.57,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00535",
+    "customer_id": "CUST-0119",
+    "product_id": "PROD-0170",
+    "order_date": "2024-08-09",
+    "quantity": 8,
+    "amount": 47.25,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00536",
+    "customer_id": "CUST-0277",
+    "product_id": "PROD-0008",
+    "order_date": "2024-03-22",
+    "quantity": 1,
+    "amount": 1565.05,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00537",
+    "customer_id": "CUST-0144",
+    "product_id": "PROD-0098",
+    "order_date": "2024-02-11",
+    "quantity": 10,
+    "amount": 1142.47,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00538",
+    "customer_id": "CUST-0147",
+    "product_id": "PROD-0017",
+    "order_date": "2024-11-14",
+    "quantity": 8,
+    "amount": 881.93,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00539",
+    "customer_id": "CUST-0275",
+    "product_id": "PROD-0094",
+    "order_date": "2024-07-25",
+    "quantity": 1,
+    "amount": 318.78,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00540",
+    "customer_id": "CUST-0230",
+    "product_id": "PROD-0193",
+    "order_date": "2024-01-26",
+    "quantity": 6,
+    "amount": 683.3,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00541",
+    "customer_id": "CUST-0079",
+    "order_date": "2024-02-13",
+    "quantity": 4,
+    "amount": 1045.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00542",
+    "customer_id": "CUST-0006",
+    "product_id": "PROD-0059",
+    "order_date": "2024-05-05",
+    "quantity": 1,
+    "amount": 438.9,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00543",
+    "customer_id": "CUST-0220",
+    "order_date": "2024-07-02",
+    "quantity": 6,
+    "amount": 1343.95,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00544",
+    "customer_id": "CUST-0178",
+    "product_id": "PROD-0193",
+    "order_date": "2024-11-30",
+    "quantity": 6,
+    "amount": 1223.25,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00545",
+    "customer_id": "CUST-0089",
+    "product_id": "PROD-0060",
+    "order_date": "2024-01-10",
+    "quantity": 10,
+    "amount": 121.54,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00546",
+    "customer_id": "CUST-0068",
+    "product_id": "PROD-0012",
+    "order_date": "2024-07-18",
+    "quantity": 3,
+    "amount": 549.0,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00547",
+    "customer_id": "CUST-0084",
+    "product_id": "PROD-0042",
+    "order_date": "2024-07-24",
+    "quantity": 3,
+    "amount": 190.83,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00548",
+    "customer_id": "CUST-0133",
+    "product_id": "PROD-0170",
+    "order_date": "2024-07-16",
+    "quantity": 9,
+    "amount": 1833.42,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00549",
+    "customer_id": "CUST-0134",
+    "product_id": "PROD-0106",
+    "order_date": "2024-10-01",
+    "quantity": 2,
+    "amount": 649.02,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00550",
+    "customer_id": "CUST-0185",
+    "product_id": "PROD-0164",
+    "order_date": "2024-01-21",
+    "quantity": 9,
+    "amount": 109.59,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00551",
+    "customer_id": "CUST-0174",
+    "product_id": "PROD-0130",
+    "order_date": "2024-01-22",
+    "quantity": 2,
+    "amount": 1261.56,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00552",
+    "customer_id": "CUST-0274",
+    "product_id": "PROD-0073",
+    "order_date": "2024-12-13",
+    "quantity": 5,
+    "amount": 776.7,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00553",
+    "customer_id": "CUST-0232",
+    "product_id": "PROD-0147",
+    "order_date": "2024-05-28",
+    "quantity": 2,
+    "amount": 1258.13,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00554",
+    "customer_id": "CUST-0263",
+    "product_id": "PROD-0011",
+    "order_date": "2024-11-19",
+    "quantity": 4,
+    "amount": 1066.52,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00555",
+    "customer_id": "CUST-0038",
+    "product_id": "PROD-0117",
+    "order_date": "2024-11-17",
+    "quantity": 1,
+    "amount": 1342.52,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00556",
+    "customer_id": "CUST-0181",
+    "product_id": "PROD-0027",
+    "order_date": "2024-01-01",
+    "quantity": 10,
+    "amount": 1200.55,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00557",
+    "customer_id": "CUST-0057",
+    "product_id": "PROD-0127",
+    "order_date": "2024-07-19",
+    "quantity": 2,
+    "amount": 1473.09,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00558",
+    "customer_id": "CUST-0286",
+    "product_id": "PROD-0117",
+    "order_date": "2024-05-13",
+    "quantity": 3,
+    "amount": 507.05,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00559",
+    "customer_id": "CUST-0165",
+    "product_id": "PROD-0176",
+    "order_date": "2024-11-04",
+    "quantity": 5,
+    "amount": 360.53,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00560",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0178",
+    "order_date": "2024-02-23",
+    "quantity": 9,
+    "amount": 1482.68,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00561",
+    "product_id": "PROD-0128",
+    "order_date": "2024-06-08",
+    "quantity": 9,
+    "amount": 616.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00562",
+    "customer_id": "CUST-0192",
+    "product_id": "PROD-0158",
+    "order_date": "2024-06-11",
+    "quantity": 7,
+    "amount": 30.55,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00563",
+    "customer_id": "CUST-0230",
+    "product_id": "PROD-0128",
+    "order_date": "2024-12-13",
+    "quantity": 5,
+    "amount": 387.04,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00564",
+    "customer_id": "CUST-0163",
+    "product_id": "PROD-0107",
+    "order_date": "2024-09-19",
+    "quantity": 4,
+    "amount": 328.32,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00565",
+    "customer_id": "CUST-0184",
+    "product_id": "PROD-0146",
+    "order_date": "2024-03-03",
+    "quantity": 3,
+    "amount": 328.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00566",
+    "customer_id": "CUST-0069",
+    "product_id": "PROD-0008",
+    "order_date": "2024-06-19",
+    "quantity": 6,
+    "amount": 1620.95,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00567",
+    "customer_id": "CUST-0211",
+    "product_id": "PROD-0056",
+    "order_date": "2024-11-30",
+    "quantity": 1,
+    "amount": 651.93,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00568",
+    "customer_id": "CUST-0126",
+    "product_id": "PROD-0119",
+    "order_date": "2024-12-10",
+    "quantity": 3,
+    "amount": 472.86,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00569",
+    "product_id": "PROD-0020",
+    "order_date": "2024-10-07",
+    "quantity": 6,
+    "amount": 95.06,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00570",
+    "customer_id": "CUST-0105",
+    "product_id": "PROD-0186",
+    "order_date": "2024-06-23",
+    "quantity": 2,
+    "amount": 203.22,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00571",
+    "customer_id": "CUST-0081",
+    "product_id": "PROD-0017",
+    "order_date": "2024-07-08",
+    "quantity": 2,
+    "amount": 1411.7,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00572",
+    "customer_id": "CUST-0152",
+    "product_id": "PROD-0131",
+    "order_date": "2024-02-29",
+    "quantity": 2,
+    "amount": 750.51,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00573",
+    "customer_id": "CUST-0153",
+    "product_id": "PROD-0003",
+    "order_date": "2024-09-22",
+    "quantity": 2,
+    "amount": 1982.95,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00574",
+    "customer_id": "CUST-0157",
+    "product_id": "PROD-0193",
+    "order_date": "2024-07-04",
+    "quantity": 3,
+    "amount": 785.03,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00575",
+    "customer_id": "CUST-0269",
+    "product_id": "PROD-0123",
+    "order_date": "2024-12-09",
+    "quantity": 4,
+    "amount": 890.07,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00576",
+    "customer_id": "CUST-0205",
+    "product_id": "PROD-0192",
+    "order_date": "2024-05-27",
+    "quantity": 5,
+    "amount": 570.72,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00577",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0157",
+    "order_date": "2024-08-23",
+    "quantity": 3,
+    "amount": 1320.42,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00578",
+    "customer_id": "CUST-0033",
+    "product_id": "PROD-0012",
+    "order_date": "2024-09-09",
+    "quantity": 5,
+    "amount": 44.04,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00579",
+    "customer_id": "CUST-0262",
+    "product_id": "PROD-0146",
+    "order_date": "2024-06-29",
+    "quantity": 2,
+    "amount": 1468.15,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00580",
+    "customer_id": "CUST-0143",
+    "product_id": "PROD-0148",
+    "order_date": "2024-04-28",
+    "quantity": 9,
+    "amount": 1180.37,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00581",
+    "customer_id": "CUST-0222",
+    "product_id": "PROD-0109",
+    "order_date": "2024-09-19",
+    "quantity": 7,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00582",
+    "customer_id": "CUST-0101",
+    "product_id": "PROD-0192",
+    "order_date": "2024-08-23",
+    "quantity": 3,
+    "amount": 702.19,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00583",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0084",
+    "order_date": "2024-02-11",
+    "quantity": 3,
+    "amount": 650.31,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00584",
+    "customer_id": "CUST-0284",
+    "product_id": "PROD-0177",
+    "order_date": "2024-12-08",
+    "quantity": 3,
+    "amount": 1871.28,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00585",
+    "customer_id": "CUST-0204",
+    "product_id": "PROD-0137",
+    "order_date": "2024-06-05",
+    "quantity": 7,
+    "amount": 128.69,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00586",
+    "customer_id": "CUST-0285",
+    "product_id": "PROD-0053",
+    "order_date": "2024-07-14",
+    "quantity": 9,
+    "amount": 362.85,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00587",
+    "customer_id": "CUST-0209",
+    "product_id": "PROD-0192",
+    "order_date": "2024-06-17",
+    "quantity": 2,
+    "amount": 1630.97,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00588",
+    "customer_id": "CUST-0233",
+    "product_id": "PROD-0027",
+    "order_date": "2024-04-21",
+    "quantity": 4,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00589",
+    "customer_id": "CUST-0259",
+    "product_id": "PROD-0041",
+    "order_date": "2024-12-21",
+    "quantity": 4,
+    "amount": 387.85,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00590",
+    "customer_id": "CUST-0096",
+    "product_id": "PROD-0119",
+    "order_date": "2024-08-03",
+    "quantity": 10,
+    "amount": 705.16,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00591",
+    "customer_id": "CUST-0247",
+    "order_date": "2024-11-06",
+    "quantity": 7,
+    "amount": 818.06,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00592",
+    "customer_id": "CUST-0276",
+    "product_id": "PROD-0134",
+    "order_date": "2024-11-17",
+    "quantity": 2,
+    "amount": 22.49,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00593",
+    "customer_id": "CUST-0228",
+    "product_id": "PROD-0105",
+    "order_date": "2024-12-12",
+    "quantity": 2,
+    "amount": 939.51,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00594",
+    "customer_id": "CUST-0274",
+    "product_id": "PROD-0165",
+    "order_date": "2024-08-15",
+    "quantity": 4,
+    "amount": 1163.32,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00595",
+    "customer_id": "CUST-0078",
+    "product_id": "PROD-0180",
+    "order_date": "2024-03-11",
+    "quantity": 7,
+    "amount": 1981.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00596",
+    "customer_id": "CUST-0182",
+    "product_id": "PROD-0148",
+    "order_date": "2024-11-20",
+    "quantity": 2,
+    "amount": 1227.15,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00597",
+    "product_id": "PROD-0155",
+    "order_date": "2024-09-07",
+    "quantity": 5,
+    "amount": 693.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00598",
+    "customer_id": "CUST-0297",
+    "product_id": "PROD-0156",
+    "order_date": "2024-01-05",
+    "quantity": 1,
+    "amount": 1774.32,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00599",
+    "product_id": "PROD-0017",
+    "order_date": "2024-09-28",
+    "quantity": 8,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00600",
+    "customer_id": "CUST-0255",
+    "product_id": "PROD-0066",
+    "order_date": "2024-11-29",
+    "quantity": 9,
+    "amount": 620.92,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00601",
+    "customer_id": "CUST-0100",
+    "product_id": "PROD-0156",
+    "order_date": "2024-07-12",
+    "quantity": 9,
+    "amount": 1907.68,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00602",
+    "customer_id": "CUST-0176",
+    "product_id": "PROD-0053",
+    "order_date": "2024-10-20",
+    "quantity": 7,
+    "amount": 1042.79,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00603",
+    "customer_id": "CUST-0274",
+    "order_date": "2024-12-06",
+    "quantity": 5,
+    "amount": 1555.05,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00604",
+    "customer_id": "CUST-0168",
+    "product_id": "PROD-0044",
+    "order_date": "2024-07-02",
+    "quantity": 2,
+    "amount": 1752.92,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00605",
+    "customer_id": "CUST-0205",
+    "product_id": "PROD-0075",
+    "order_date": "2024-03-18",
+    "quantity": 9,
+    "amount": 87.78,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00606",
+    "customer_id": "CUST-0054",
+    "product_id": "PROD-0198",
+    "order_date": "2024-06-10",
+    "quantity": 4,
+    "amount": 723.55,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00607",
+    "customer_id": "CUST-0157",
+    "product_id": "PROD-0171",
+    "order_date": "2024-12-03",
+    "quantity": 9,
+    "amount": 666.46,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00608",
+    "customer_id": "CUST-0213",
+    "product_id": "PROD-0061",
+    "order_date": "2024-11-06",
+    "quantity": 1,
+    "amount": 1111.13,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00609",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0174",
+    "order_date": "2024-08-12",
+    "quantity": 6,
+    "amount": 11.26,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00610",
+    "customer_id": "CUST-0009",
+    "product_id": "PROD-0092",
+    "order_date": "2024-03-30",
+    "quantity": 7,
+    "amount": 1293.65,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00611",
+    "customer_id": "CUST-0151",
+    "product_id": "PROD-0111",
+    "order_date": "2024-02-02",
+    "quantity": 8,
+    "amount": 1957.71,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00612",
+    "customer_id": "CUST-0272",
+    "product_id": "PROD-0121",
+    "order_date": "2024-12-02",
+    "quantity": 3,
+    "amount": 1310.72,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00613",
+    "customer_id": "CUST-0063",
+    "product_id": "PROD-0013",
+    "order_date": "2024-02-19",
+    "quantity": 4,
+    "amount": 861.18,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00614",
+    "customer_id": "CUST-0141",
+    "product_id": "PROD-0171",
+    "order_date": "2024-12-23",
+    "quantity": 6,
+    "amount": 792.86,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00615",
+    "customer_id": "CUST-0020",
+    "product_id": "PROD-0097",
+    "order_date": "2024-11-26",
+    "quantity": 3,
+    "amount": 338.02,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00616",
+    "customer_id": "CUST-0071",
+    "product_id": "PROD-0081",
+    "order_date": "2024-05-12",
+    "quantity": 7,
+    "amount": 1745.76,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00617",
+    "customer_id": "CUST-0111",
+    "order_date": "2024-06-19",
+    "quantity": 5,
+    "amount": 670.25,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00618",
+    "customer_id": "CUST-0148",
+    "product_id": "PROD-0176",
+    "order_date": "2024-10-01",
+    "quantity": 6,
+    "amount": 614.11,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00619",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0002",
+    "order_date": "2024-09-07",
+    "quantity": 8,
+    "amount": 1073.41,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00620",
+    "customer_id": "CUST-0029",
+    "product_id": "PROD-0001",
+    "order_date": "2024-03-29",
+    "quantity": 4,
+    "amount": 212.24,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00621",
+    "customer_id": "CUST-0242",
+    "product_id": "PROD-0061",
+    "order_date": "2024-04-24",
+    "quantity": 3,
+    "amount": 1859.3,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00622",
+    "customer_id": "CUST-0285",
+    "product_id": "PROD-0083",
+    "order_date": "2024-03-25",
+    "quantity": 6,
+    "amount": 1238.8,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00623",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0026",
+    "order_date": "2024-03-20",
+    "quantity": 7,
+    "amount": 288.49,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00624",
+    "customer_id": "CUST-0173",
+    "order_date": "2024-04-07",
+    "quantity": 9,
+    "amount": 142.45,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00625",
+    "customer_id": "CUST-0138",
+    "product_id": "PROD-0121",
+    "order_date": "2024-09-07",
+    "quantity": 4,
+    "amount": 913.67,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00626",
+    "customer_id": "CUST-0152",
+    "product_id": "PROD-0029",
+    "order_date": "2024-09-20",
+    "quantity": 8,
+    "amount": 1748.95,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00627",
+    "customer_id": "CUST-0149",
+    "product_id": "PROD-0155",
+    "order_date": "2024-02-07",
+    "quantity": 4,
+    "amount": 406.88,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00628",
+    "customer_id": "CUST-0112",
+    "product_id": "PROD-0108",
+    "order_date": "2024-08-28",
+    "quantity": 2,
+    "amount": 258.38,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00629",
+    "customer_id": "CUST-0020",
+    "product_id": "PROD-0132",
+    "order_date": "2024-04-29",
+    "quantity": 8,
+    "amount": 859.98,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00630",
+    "customer_id": "CUST-0246",
+    "product_id": "PROD-0140",
+    "order_date": "2024-10-07",
+    "quantity": 8,
+    "amount": 1590.86,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00631",
+    "customer_id": "CUST-0063",
+    "product_id": "PROD-0114",
+    "order_date": "2024-11-30",
+    "quantity": 5,
+    "amount": 633.79,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00632",
+    "customer_id": "CUST-0263",
+    "product_id": "PROD-0013",
+    "order_date": "2024-02-10",
+    "quantity": 2,
+    "amount": 970.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00633",
+    "customer_id": "CUST-0196",
+    "product_id": "PROD-0128",
+    "order_date": "2024-03-16",
+    "quantity": 2,
+    "amount": 592.15,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00634",
+    "customer_id": "CUST-0034",
+    "product_id": "PROD-0080",
+    "order_date": "2024-05-28",
+    "quantity": 4,
+    "amount": 1181.81,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00635",
+    "customer_id": "CUST-0221",
+    "product_id": "PROD-0068",
+    "order_date": "2024-09-22",
+    "quantity": 6,
+    "amount": 1261.92,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00636",
+    "product_id": "PROD-0153",
+    "order_date": "2024-10-29",
+    "quantity": 9,
+    "amount": 233.21,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00637",
+    "customer_id": "CUST-0044",
+    "product_id": "PROD-0139",
+    "order_date": "2024-03-23",
+    "quantity": 10,
+    "amount": 335.81,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00638",
+    "customer_id": "CUST-0264",
+    "product_id": "PROD-0199",
+    "order_date": "2024-04-27",
+    "quantity": 9,
+    "amount": 785.83,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00639",
+    "customer_id": "CUST-0225",
+    "product_id": "PROD-0044",
+    "order_date": "2024-10-01",
+    "quantity": 9,
+    "amount": 1169.85,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00640",
+    "customer_id": "CUST-0065",
+    "product_id": "PROD-0133",
+    "order_date": "2024-02-05",
+    "quantity": 2,
+    "amount": 1510.93,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00641",
+    "customer_id": "CUST-0038",
+    "product_id": "PROD-0036",
+    "order_date": "2024-10-03",
+    "quantity": 5,
+    "amount": 1464.94,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00642",
+    "customer_id": "CUST-0169",
+    "product_id": "PROD-0193",
+    "order_date": "2024-01-28",
+    "quantity": 10,
+    "amount": 929.62,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00643",
+    "customer_id": "CUST-0106",
+    "product_id": "PROD-0109",
+    "order_date": "2024-03-03",
+    "quantity": 8,
+    "amount": 1581.92,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00644",
+    "customer_id": "CUST-0112",
+    "product_id": "PROD-0164",
+    "order_date": "2024-07-20",
+    "quantity": 1,
+    "amount": 175.17,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00645",
+    "customer_id": "CUST-0296",
+    "product_id": "PROD-0063",
+    "order_date": "2024-08-13",
+    "quantity": 10,
+    "amount": 1552.97,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00646",
+    "customer_id": "CUST-0012",
+    "product_id": "PROD-0189",
+    "order_date": "2024-04-07",
+    "quantity": 10,
+    "amount": 1157.11,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00647",
+    "customer_id": "CUST-0228",
+    "product_id": "PROD-0120",
+    "order_date": "2024-09-10",
+    "quantity": 10,
+    "amount": 1668.46,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00648",
+    "customer_id": "CUST-0114",
+    "product_id": "PROD-0096",
+    "order_date": "2024-02-23",
+    "quantity": 2,
+    "amount": 1174.55,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00649",
+    "customer_id": "CUST-0238",
+    "product_id": "PROD-0192",
+    "order_date": "2024-11-06",
+    "quantity": 1,
+    "amount": 1511.54,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00650",
+    "product_id": "PROD-0032",
+    "order_date": "2024-01-23",
+    "quantity": 10,
+    "amount": 1494.8,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00651",
+    "customer_id": "CUST-0243",
+    "product_id": "PROD-0079",
+    "order_date": "2024-09-26",
+    "quantity": 3,
+    "amount": 1707.13,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00652",
+    "customer_id": "CUST-0272",
+    "product_id": "PROD-0084",
+    "order_date": "2024-03-17",
+    "quantity": 9,
+    "amount": 1152.2,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00653",
+    "customer_id": "CUST-0070",
+    "product_id": "PROD-0077",
+    "order_date": "2024-10-14",
+    "quantity": 4,
+    "amount": 131.38,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00654",
+    "customer_id": "CUST-0206",
+    "product_id": "PROD-0036",
+    "order_date": "2024-06-20",
+    "quantity": 8,
+    "amount": 419.23,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00655",
+    "customer_id": "CUST-0124",
+    "product_id": "PROD-0159",
+    "order_date": "2024-05-03",
+    "quantity": 1,
+    "amount": 425.88,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00656",
+    "customer_id": "CUST-0150",
+    "product_id": "PROD-0116",
+    "order_date": "2024-02-18",
+    "quantity": 4,
+    "amount": 189.79,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00657",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0089",
+    "order_date": "2024-11-14",
+    "quantity": 2,
+    "amount": 1140.52,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00658",
+    "customer_id": "CUST-0261",
+    "product_id": "PROD-0062",
+    "order_date": "2024-01-09",
+    "quantity": 8,
+    "amount": 1323.45,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00659",
+    "customer_id": "CUST-0194",
+    "product_id": "PROD-0105",
+    "order_date": "2024-07-31",
+    "quantity": 1,
+    "amount": 1993.57,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00660",
+    "customer_id": "CUST-0212",
+    "product_id": "PROD-0020",
+    "order_date": "2024-12-29",
+    "quantity": 1,
+    "amount": 520.29,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00661",
+    "customer_id": "CUST-0105",
+    "product_id": "PROD-0086",
+    "order_date": "2024-01-11",
+    "quantity": 9,
+    "amount": 1272.87,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00662",
+    "customer_id": "CUST-0064",
+    "product_id": "PROD-0010",
+    "order_date": "2024-08-06",
+    "quantity": 4,
+    "amount": 1950.87,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00663",
+    "customer_id": "CUST-0250",
+    "product_id": "PROD-0108",
+    "order_date": "2024-08-06",
+    "quantity": 4,
+    "amount": 535.48,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00664",
+    "customer_id": "CUST-0233",
+    "product_id": "PROD-0030",
+    "order_date": "2024-02-25",
+    "quantity": 9,
+    "amount": 1356.1,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00665",
+    "customer_id": "CUST-0295",
+    "product_id": "PROD-0012",
+    "order_date": "2024-04-08",
+    "quantity": 7,
+    "amount": 1154.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00666",
+    "customer_id": "CUST-0089",
+    "product_id": "PROD-0130",
+    "order_date": "2024-05-05",
+    "quantity": 9,
+    "amount": 1143.64,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00667",
+    "customer_id": "CUST-0180",
+    "product_id": "PROD-0029",
+    "order_date": "2024-03-24",
+    "quantity": 4,
+    "amount": 1743.63,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00668",
+    "customer_id": "CUST-0064",
+    "order_date": "2024-02-27",
+    "quantity": 5,
+    "amount": 1693.26,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00669",
+    "customer_id": "CUST-0197",
+    "product_id": "PROD-0070",
+    "order_date": "2024-11-19",
+    "quantity": 1,
+    "amount": 1579.78,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00670",
+    "customer_id": "CUST-0106",
+    "product_id": "PROD-0141",
+    "order_date": "2024-12-20",
+    "quantity": 8,
+    "amount": 1019.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00671",
+    "customer_id": "CUST-0146",
+    "product_id": "PROD-0195",
+    "order_date": "2024-04-03",
+    "quantity": 8,
+    "amount": 436.75,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00672",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0090",
+    "order_date": "2024-12-15",
+    "quantity": 4,
+    "amount": 1249.15,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00673",
+    "customer_id": "CUST-0179",
+    "product_id": "PROD-0068",
+    "order_date": "2024-09-29",
+    "quantity": 3,
+    "amount": 797.84,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00674",
+    "customer_id": "CUST-0018",
+    "product_id": "PROD-0186",
+    "order_date": "2024-03-09",
+    "quantity": 6,
+    "amount": 1789.93,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00675",
+    "customer_id": "CUST-0254",
+    "product_id": "PROD-0177",
+    "order_date": "2024-05-17",
+    "quantity": 10,
+    "amount": 122.63,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00676",
+    "customer_id": "CUST-0123",
+    "product_id": "PROD-0142",
+    "order_date": "2024-03-30",
+    "quantity": 2,
+    "amount": 1995.68,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00677",
+    "customer_id": "CUST-0142",
+    "product_id": "PROD-0140",
+    "order_date": "2024-11-02",
+    "quantity": 8,
+    "amount": 296.95,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00678",
+    "customer_id": "CUST-0295",
+    "product_id": "PROD-0105",
+    "order_date": "2024-01-19",
+    "quantity": 4,
+    "amount": 1966.1,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00679",
+    "customer_id": "CUST-0008",
+    "product_id": "PROD-0068",
+    "order_date": "2024-08-06",
+    "quantity": 4,
+    "amount": 379.19,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00680",
+    "customer_id": "CUST-0196",
+    "product_id": "PROD-0135",
+    "order_date": "2024-01-29",
+    "quantity": 7,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00681",
+    "customer_id": "CUST-0087",
+    "order_date": "2024-06-12",
+    "quantity": 3,
+    "amount": 902.82,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00682",
+    "customer_id": "CUST-0213",
+    "product_id": "PROD-0185",
+    "order_date": "2024-10-03",
+    "quantity": 3,
+    "amount": 1787.59,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00683",
+    "customer_id": "CUST-0239",
+    "product_id": "PROD-0122",
+    "order_date": "2024-10-06",
+    "quantity": 10,
+    "amount": 29.85,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00684",
+    "customer_id": "CUST-0237",
+    "product_id": "PROD-0056",
+    "order_date": "2024-12-12",
+    "quantity": 10,
+    "amount": 61.73,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00685",
+    "customer_id": "CUST-0056",
+    "product_id": "PROD-0053",
+    "order_date": "2024-12-10",
+    "quantity": 9,
+    "amount": 328.89,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00686",
+    "customer_id": "CUST-0254",
+    "product_id": "PROD-0037",
+    "order_date": "2024-09-19",
+    "quantity": 3,
+    "amount": 1313.62,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00687",
+    "customer_id": "CUST-0058",
+    "product_id": "PROD-0127",
+    "order_date": "2024-10-08",
+    "quantity": 2,
+    "amount": 1489.53,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00688",
+    "customer_id": "CUST-0157",
+    "product_id": "PROD-0063",
+    "order_date": "2024-06-01",
+    "quantity": 7,
+    "amount": 915.03,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00689",
+    "product_id": "PROD-0048",
+    "order_date": "2024-09-23",
+    "quantity": 6,
+    "amount": 1715.09,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00690",
+    "customer_id": "CUST-0139",
+    "product_id": "PROD-0194",
+    "order_date": "2024-09-21",
+    "quantity": 2,
+    "amount": 1823.63,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00691",
+    "customer_id": "CUST-0229",
+    "order_date": "2024-07-02",
+    "quantity": 3,
+    "amount": 617.13,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00692",
+    "customer_id": "CUST-0116",
+    "product_id": "PROD-0034",
+    "order_date": "2024-06-22",
+    "quantity": 8,
+    "amount": 638.45,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00693",
+    "customer_id": "CUST-0069",
+    "product_id": "PROD-0070",
+    "order_date": "2024-04-26",
+    "quantity": 6,
+    "amount": 1941.32,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00694",
+    "customer_id": "CUST-0055",
+    "product_id": "PROD-0148",
+    "order_date": "2024-05-15",
+    "quantity": 2,
+    "amount": 271.51,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00695",
+    "customer_id": "CUST-0277",
+    "product_id": "PROD-0104",
+    "order_date": "2024-10-30",
+    "quantity": 5,
+    "amount": 1612.79,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00696",
+    "customer_id": "CUST-0264",
+    "product_id": "PROD-0173",
+    "order_date": "2024-12-05",
+    "quantity": 7,
+    "amount": 1584.42,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00697",
+    "customer_id": "CUST-0133",
+    "product_id": "PROD-0007",
+    "order_date": "2024-12-07",
+    "quantity": 9,
+    "amount": 630.8,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00698",
+    "customer_id": "CUST-0252",
+    "product_id": "PROD-0075",
+    "order_date": "2024-01-31",
+    "quantity": 10,
+    "amount": 1148.06,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00699",
+    "customer_id": "CUST-0271",
+    "product_id": "PROD-0197",
+    "order_date": "2024-02-12",
+    "quantity": 4,
+    "amount": 1146.85,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00700",
+    "customer_id": "CUST-0143",
+    "product_id": "PROD-0139",
+    "order_date": "2024-10-14",
+    "quantity": 5,
+    "amount": 1959.5,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00701",
+    "customer_id": "CUST-0294",
+    "product_id": "PROD-0136",
+    "order_date": "2024-06-09",
+    "quantity": 7,
+    "amount": 243.36,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00702",
+    "customer_id": "CUST-0086",
+    "product_id": "PROD-0052",
+    "order_date": "2024-03-16",
+    "quantity": 8,
+    "amount": 141.18,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00703",
+    "customer_id": "CUST-0107",
+    "order_date": "2024-03-30",
+    "quantity": 4,
+    "amount": 12.97,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00704",
+    "product_id": "PROD-0117",
+    "order_date": "2024-03-24",
+    "quantity": 4,
+    "amount": 1490.12,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00705",
+    "customer_id": "CUST-0061",
+    "product_id": "PROD-0104",
+    "order_date": "2024-05-09",
+    "quantity": 1,
+    "amount": 251.42,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00706",
+    "customer_id": "CUST-0072",
+    "product_id": "PROD-0176",
+    "order_date": "2024-10-30",
+    "quantity": 8,
+    "amount": 1642.6,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00707",
+    "customer_id": "CUST-0023",
+    "product_id": "PROD-0100",
+    "order_date": "2024-12-13",
+    "quantity": 1,
+    "amount": 1482.63,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00708",
+    "customer_id": "CUST-0281",
+    "product_id": "PROD-0109",
+    "order_date": "2024-02-21",
+    "quantity": 8,
+    "amount": 1886.18,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00709",
+    "customer_id": "CUST-0128",
+    "product_id": "PROD-0112",
+    "order_date": "2024-09-09",
+    "quantity": 2,
+    "amount": 1371.75,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00710",
+    "customer_id": "CUST-0044",
+    "product_id": "PROD-0082",
+    "order_date": "2024-08-13",
+    "quantity": 2,
+    "amount": 1051.55,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00711",
+    "customer_id": "CUST-0159",
+    "product_id": "PROD-0039",
+    "order_date": "2024-07-21",
+    "quantity": 1,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00712",
+    "customer_id": "CUST-0123",
+    "product_id": "PROD-0072",
+    "order_date": "2024-04-28",
+    "quantity": 7,
+    "amount": 414.87,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00713",
+    "customer_id": "CUST-0140",
+    "product_id": "PROD-0104",
+    "order_date": "2024-05-08",
+    "quantity": 7,
+    "amount": 573.93,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00714",
+    "customer_id": "CUST-0009",
+    "product_id": "PROD-0036",
+    "order_date": "2024-12-20",
+    "quantity": 9,
+    "amount": 1763.66,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00715",
+    "customer_id": "CUST-0148",
+    "product_id": "PROD-0001",
+    "order_date": "2024-10-21",
+    "quantity": 3,
+    "amount": 1031.54,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00716",
+    "customer_id": "CUST-0167",
+    "product_id": "PROD-0035",
+    "order_date": "2024-04-25",
+    "quantity": 8,
+    "amount": 998.79,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00717",
+    "customer_id": "CUST-0114",
+    "product_id": "PROD-0089",
+    "order_date": "2024-01-08",
+    "quantity": 8,
+    "amount": 327.94,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00718",
+    "customer_id": "CUST-0170",
+    "product_id": "PROD-0028",
+    "order_date": "2024-04-10",
+    "quantity": 9,
+    "amount": 1107.8,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00719",
+    "customer_id": "CUST-0010",
+    "order_date": "2024-03-14",
+    "quantity": 7,
+    "amount": 698.44,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00720",
+    "customer_id": "CUST-0210",
+    "product_id": "PROD-0007",
+    "order_date": "2024-03-02",
+    "quantity": 1,
+    "amount": 536.36,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00721",
+    "customer_id": "CUST-0090",
+    "product_id": "PROD-0052",
+    "order_date": "2024-09-29",
+    "quantity": 3,
+    "amount": 188.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00722",
+    "customer_id": "CUST-0136",
+    "product_id": "PROD-0137",
+    "order_date": "2024-12-22",
+    "quantity": 6,
+    "amount": 258.94,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00723",
+    "customer_id": "CUST-0024",
+    "product_id": "PROD-0079",
+    "order_date": "2024-12-08",
+    "quantity": 3,
+    "amount": 630.99,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00724",
+    "customer_id": "CUST-0013",
+    "product_id": "PROD-0028",
+    "order_date": "2024-11-09",
+    "quantity": 10,
+    "amount": 771.81,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00725",
+    "customer_id": "CUST-0159",
+    "product_id": "PROD-0126",
+    "order_date": "2024-06-15",
+    "quantity": 3,
+    "amount": 1928.44,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00726",
+    "customer_id": "CUST-0084",
+    "product_id": "PROD-0082",
+    "order_date": "2024-10-10",
+    "quantity": 2,
+    "amount": 1074.17,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00727",
+    "customer_id": "CUST-0002",
+    "product_id": "PROD-0131",
+    "order_date": "2024-04-13",
+    "quantity": 7,
+    "amount": 911.6,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00728",
+    "customer_id": "CUST-0067",
+    "product_id": "PROD-0071",
+    "order_date": "2024-07-19",
+    "quantity": 2,
+    "amount": 1905.88,
+    "currency": "USD",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00729",
+    "customer_id": "CUST-0139",
+    "product_id": "PROD-0160",
+    "order_date": "2024-06-23",
+    "quantity": 5,
+    "amount": 1026.17,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00730",
+    "customer_id": "CUST-0019",
+    "product_id": "PROD-0106",
+    "order_date": "2024-07-22",
+    "quantity": 2,
+    "amount": 729.6,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00731",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0070",
+    "order_date": "2024-10-23",
+    "quantity": 4,
+    "amount": 259.85,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00732",
+    "customer_id": "CUST-0057",
+    "product_id": "PROD-0039",
+    "order_date": "2024-03-07",
+    "quantity": 2,
+    "amount": 1099.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00733",
+    "customer_id": "CUST-0132",
+    "product_id": "PROD-0148",
+    "order_date": "2024-12-24",
+    "quantity": 3,
+    "amount": 335.62,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00734",
+    "customer_id": "CUST-0052",
+    "product_id": "PROD-0172",
+    "order_date": "2024-09-02",
+    "quantity": 10,
+    "amount": 1535.17,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00735",
+    "customer_id": "CUST-0220",
+    "product_id": "PROD-0060",
+    "order_date": "2024-01-25",
+    "quantity": 5,
+    "amount": 505.66,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00736",
+    "product_id": "PROD-0133",
+    "order_date": "2024-02-15",
+    "quantity": 5,
+    "amount": 1450.79,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00737",
+    "customer_id": "CUST-0010",
+    "product_id": "PROD-0089",
+    "order_date": "2024-10-06",
+    "quantity": 2,
+    "amount": 1733.68,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00738",
+    "customer_id": "CUST-0143",
+    "order_date": "2024-03-05",
+    "quantity": 3,
+    "amount": 628.89,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00739",
+    "customer_id": "CUST-0123",
+    "product_id": "PROD-0128",
+    "order_date": "2024-03-30",
+    "quantity": 3,
+    "amount": 18.34,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00740",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0179",
+    "order_date": "2024-07-19",
+    "quantity": 4,
+    "amount": 413.25,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00741",
+    "customer_id": "CUST-0142",
+    "product_id": "PROD-0009",
+    "order_date": "2024-06-20",
+    "quantity": 1,
+    "amount": 169.56,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00742",
+    "customer_id": "CUST-0255",
+    "product_id": "PROD-0192",
+    "order_date": "2024-04-27",
+    "quantity": 2,
+    "amount": 1502.92,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00743",
+    "customer_id": "CUST-0199",
+    "product_id": "PROD-0040",
+    "order_date": "2024-01-14",
+    "quantity": 6,
+    "amount": 1770.41,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00744",
+    "customer_id": "CUST-0146",
+    "product_id": "PROD-0163",
+    "order_date": "2024-01-06",
+    "quantity": 8,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00745",
+    "customer_id": "CUST-0225",
+    "product_id": "PROD-0088",
+    "order_date": "2024-05-26",
+    "quantity": 4,
+    "amount": 163.31,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00746",
+    "customer_id": "CUST-0228",
+    "product_id": "PROD-0134",
+    "order_date": "2024-10-12",
+    "quantity": 1,
+    "amount": 1120.64,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00747",
+    "customer_id": "CUST-0213",
+    "product_id": "PROD-0028",
+    "order_date": "2024-08-11",
+    "quantity": 7,
+    "amount": 941.22,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00748",
+    "customer_id": "CUST-0104",
+    "product_id": "PROD-0174",
+    "order_date": "2024-11-07",
+    "quantity": 10,
+    "amount": 268.26,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00749",
+    "customer_id": "CUST-0275",
+    "product_id": "PROD-0051",
+    "order_date": "2024-09-05",
+    "quantity": 8,
+    "amount": 1552.04,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00750",
+    "customer_id": "CUST-0004",
+    "product_id": "PROD-0047",
+    "order_date": "2024-11-12",
+    "quantity": 5,
+    "amount": 1800.34,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00751",
+    "customer_id": "CUST-0257",
+    "product_id": "PROD-0009",
+    "order_date": "2024-03-22",
+    "quantity": 1,
+    "amount": 936.39,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00752",
+    "customer_id": "CUST-0203",
+    "product_id": "PROD-0048",
+    "order_date": "2024-01-13",
+    "quantity": 3,
+    "amount": 434.44,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00753",
+    "customer_id": "CUST-0196",
+    "product_id": "PROD-0142",
+    "order_date": "2024-02-17",
+    "quantity": 6,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00754",
+    "customer_id": "CUST-0183",
+    "product_id": "PROD-0017",
+    "order_date": "2024-10-31",
+    "quantity": 7,
+    "amount": 1367.66,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00755",
+    "customer_id": "CUST-0073",
+    "product_id": "PROD-0023",
+    "order_date": "2024-02-09",
+    "quantity": 6,
+    "amount": 1396.99,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00756",
+    "customer_id": "CUST-0003",
+    "product_id": "PROD-0123",
+    "order_date": "2024-05-29",
+    "quantity": 1,
+    "amount": 782.91,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00757",
+    "customer_id": "CUST-0081",
+    "product_id": "PROD-0073",
+    "order_date": "2024-02-19",
+    "quantity": 4,
+    "amount": 1786.65,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00758",
+    "customer_id": "CUST-0150",
+    "order_date": "2024-11-03",
+    "quantity": 2,
+    "amount": 584.23,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00759",
+    "customer_id": "CUST-0162",
+    "product_id": "PROD-0059",
+    "order_date": "2024-04-20",
+    "quantity": 1,
+    "amount": 1629.95,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00760",
+    "customer_id": "CUST-0282",
+    "product_id": "PROD-0100",
+    "order_date": "2024-01-08",
+    "quantity": 5,
+    "amount": 1529.66,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00761",
+    "customer_id": "CUST-0282",
+    "order_date": "2024-09-05",
+    "quantity": 2,
+    "amount": 473.02,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00762",
+    "customer_id": "CUST-0080",
+    "product_id": "PROD-0126",
+    "order_date": "2024-12-11",
+    "quantity": 9,
+    "amount": 847.02,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00763",
+    "customer_id": "CUST-0283",
+    "product_id": "PROD-0087",
+    "order_date": "2024-07-28",
+    "quantity": 6,
+    "amount": 950.19,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00764",
+    "customer_id": "CUST-0253",
+    "product_id": "PROD-0085",
+    "order_date": "2024-12-03",
+    "quantity": 2,
+    "amount": 1812.61,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00765",
+    "customer_id": "CUST-0133",
+    "product_id": "PROD-0040",
+    "order_date": "2024-03-08",
+    "quantity": 7,
+    "amount": 689.32,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00766",
+    "customer_id": "CUST-0197",
+    "product_id": "PROD-0005",
+    "order_date": "2024-12-26",
+    "quantity": 3,
+    "amount": 329.94,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00767",
+    "customer_id": "CUST-0217",
+    "order_date": "2024-03-10",
+    "quantity": 8,
+    "amount": 1545.69,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00768",
+    "customer_id": "CUST-0257",
+    "product_id": "PROD-0119",
+    "order_date": "2024-05-23",
+    "quantity": 2,
+    "amount": 415.11,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00769",
+    "customer_id": "CUST-0032",
+    "product_id": "PROD-0056",
+    "order_date": "2024-01-17",
+    "quantity": 2,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00770",
+    "customer_id": "CUST-0152",
+    "product_id": "PROD-0019",
+    "order_date": "2024-06-04",
+    "quantity": 5,
+    "amount": 1778.45,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00771",
+    "customer_id": "CUST-0089",
+    "product_id": "PROD-0086",
+    "order_date": "2024-03-16",
+    "quantity": 5,
+    "amount": 332.38,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00772",
+    "customer_id": "CUST-0265",
+    "product_id": "PROD-0077",
+    "order_date": "2024-05-15",
+    "quantity": 1,
+    "amount": 380.01,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00773",
+    "customer_id": "CUST-0074",
+    "product_id": "PROD-0123",
+    "order_date": "2024-12-04",
+    "quantity": 2,
+    "amount": 1369.55,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00774",
+    "customer_id": "CUST-0071",
+    "product_id": "PROD-0092",
+    "order_date": "2024-06-01",
+    "quantity": 10,
+    "amount": 957.02,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00775",
+    "customer_id": "CUST-0209",
+    "product_id": "PROD-0172",
+    "order_date": "2024-09-18",
+    "quantity": 1,
+    "amount": 1218.69,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00776",
+    "customer_id": "CUST-0172",
+    "product_id": "PROD-0200",
+    "order_date": "2024-01-04",
+    "quantity": 6,
+    "amount": 360.97,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00777",
+    "customer_id": "CUST-0296",
+    "product_id": "PROD-0108",
+    "order_date": "2024-11-11",
+    "quantity": 2,
+    "amount": 953.79,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00778",
+    "customer_id": "CUST-0161",
+    "product_id": "PROD-0050",
+    "order_date": "2024-01-08",
+    "quantity": 6,
+    "amount": 1555.26,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00779",
+    "customer_id": "CUST-0174",
+    "product_id": "PROD-0089",
+    "order_date": "2024-11-04",
+    "quantity": 5,
+    "amount": 1004.62,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00780",
+    "customer_id": "CUST-0270",
+    "product_id": "PROD-0067",
+    "order_date": "2024-08-09",
+    "quantity": 3,
+    "amount": 1664.04,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00781",
+    "customer_id": "CUST-0106",
+    "product_id": "PROD-0047",
+    "order_date": "2024-05-07",
+    "quantity": 1,
+    "amount": 916.33,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00782",
+    "customer_id": "CUST-0238",
+    "product_id": "PROD-0095",
+    "order_date": "2024-02-07",
+    "quantity": 8,
+    "amount": 1525.54,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00783",
+    "customer_id": "CUST-0081",
+    "product_id": "PROD-0158",
+    "order_date": "2024-12-04",
+    "quantity": 9,
+    "amount": 1561.08,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00784",
+    "customer_id": "CUST-0090",
+    "order_date": "2024-11-06",
+    "quantity": 7,
+    "amount": 74.44,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00785",
+    "customer_id": "CUST-0093",
+    "product_id": "PROD-0192",
+    "order_date": "2024-10-15",
+    "quantity": 7,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00786",
+    "customer_id": "CUST-0204",
+    "product_id": "PROD-0069",
+    "order_date": "2024-04-17",
+    "quantity": 8,
+    "amount": 376.93,
+    "currency": "USD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00787",
+    "customer_id": "CUST-0010",
+    "product_id": "PROD-0056",
+    "order_date": "2024-09-11",
+    "quantity": 2,
+    "amount": 934.46,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00788",
+    "customer_id": "CUST-0017",
+    "product_id": "PROD-0075",
+    "order_date": "2024-04-09",
+    "quantity": 10,
+    "amount": 1373.65,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00789",
+    "customer_id": "CUST-0115",
+    "product_id": "PROD-0029",
+    "order_date": "2024-11-11",
+    "quantity": 8,
+    "amount": 759.7,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00790",
+    "customer_id": "CUST-0289",
+    "product_id": "PROD-0009",
+    "order_date": "2024-09-26",
+    "quantity": 7,
+    "amount": 1084.46,
+    "currency": "EUR",
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD-API-00791",
+    "customer_id": "CUST-0113",
+    "product_id": "PROD-0189",
+    "order_date": "2024-02-13",
+    "quantity": 10,
+    "amount": 226.36,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00792",
+    "customer_id": "CUST-0045",
+    "product_id": "PROD-0041",
+    "order_date": "2024-06-23",
+    "quantity": 10,
+    "amount": 1086.43,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00793",
+    "customer_id": "CUST-0221",
+    "product_id": "PROD-0184",
+    "order_date": "2024-03-20",
+    "quantity": 7,
+    "amount": 128.4,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00794",
+    "customer_id": "CUST-0156",
+    "product_id": "PROD-0092",
+    "order_date": "2024-10-17",
+    "quantity": 4,
+    "amount": 1110.4,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00795",
+    "customer_id": "CUST-0001",
+    "product_id": "PROD-0130",
+    "order_date": "2024-12-29",
+    "quantity": 9,
+    "amount": 910.76,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00796",
+    "customer_id": "CUST-0012",
+    "product_id": "PROD-0044",
+    "order_date": "2024-11-25",
+    "quantity": 1,
+    "amount": 1509.54,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00797",
+    "customer_id": "CUST-0085",
+    "product_id": "PROD-0048",
+    "order_date": "2024-08-12",
+    "quantity": 2,
+    "amount": 1194.09,
+    "currency": "EUR",
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-API-00798",
+    "customer_id": "CUST-0144",
+    "order_date": "2024-05-13",
+    "quantity": 9,
+    "amount": 1243.2,
+    "currency": "EUR",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00799",
+    "customer_id": "CUST-0127",
+    "product_id": "PROD-0053",
+    "order_date": "2024-05-18",
+    "quantity": 3,
+    "amount": 1914.67,
+    "currency": "USD",
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD-API-00800",
+    "customer_id": "CUST-0170",
+    "product_id": "PROD-0089",
+    "order_date": "2024-04-12",
+    "quantity": 1,
+    "amount": 1812.68,
+    "currency": "USD",
+    "status": "completed"
+  }
+]

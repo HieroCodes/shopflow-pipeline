@@ -1,0 +1,3 @@
+order_id,customer_id,product_id,order_date,quantity,amount,currency,status,source,reason
+ORD-006,,PROD-002,2024-04-01,1,549.0,EUR,pending,api_json,customer_id
+ORD-007,CUST-0005,,2024-05-20,2,60.0,EUR,completed,api_json,product_id

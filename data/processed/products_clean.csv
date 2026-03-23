@@ -1,0 +1,6 @@
+product_id,name,category,vendor_id,base_price_eur
+PROD-001,Laptop,Electronics,vendor_001,999.0
+PROD-002,Phone,Electronics,vendor_002,499.0
+PROD-003,Shirt,Clothing,vendor_003,264.495
+PROD-004,Apple,Food,vendor_004,1.5
+PROD-005,Dumbbell,Sports,vendor_005,29.99

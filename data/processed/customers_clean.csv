@@ -1,0 +1,6 @@
+customer_id,name,email,country,acquisition_channel,created_at
+CUST-0001,Alice,user1@test.com,FR,organic,2022-01-01
+CUST-0002,Bob,user2@test.com,US,email,2022-03-15
+CUST-0003,Charlie,user3@test.com,FR,social_media,2023-06-10
+CUST-0004,Diana,user4@test.com,DE,referral,2023-09-01
+CUST-0005,Eve,user5@test.com,FR,paid_search,2024-01-20

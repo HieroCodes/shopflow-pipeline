@@ -1,0 +1,301 @@
+customer_id,name,email,country,acquisition_channel,created_at
+CUST-0001,Hélène Ruiz,jacqueline90@example.org,FR,organic,2025-05-10
+CUST-0002,Marie Bouvier,genevievedaniel@example.org,CH,paid_search,2024-10-31
+CUST-0003,Véronique Bouchet,obesnard@example.com,BE,paid_search,2023-07-09
+CUST-0004,Édouard Dupré,cweiss@example.com,FR,referral,2024-11-22
+CUST-0005,Chantal Leclerc,virginie81@example.net,FR,referral,2024-07-01
+CUST-0006,Hugues Lebon,sylviemichel@example.com,CA,organic,2024-11-22
+CUST-0007,Gilles Maillet,andregilles@example.net,FR,organic,2023-06-04
+CUST-0008,Clémence Mendès,lenoirstephane@example.net,BE,paid_search,2026-03-19
+CUST-0009,Guy-Eugène Vallet,bmorel@example.org,SN,referral,2024-05-28
+CUST-0010,Charles Sauvage,lteixeira@example.org,FR,referral,2024-03-05
+CUST-0011,Élodie Legros du Boucher,marquesclaire@example.org,BE,referral,2022-11-30
+CUST-0012,Anne Le Delattre,lgimenez@example.com,CA,paid_search,2025-09-06
+CUST-0013,Susan Collet,matthieutessier@example.com,CA,referral,2022-04-17
+CUST-0014,Jean Ollivier,clairemarchal@example.net,CH,organic,2025-03-31
+CUST-0015,Honoré Collet,hrossi@example.net,BE,email,2025-04-27
+CUST-0016,Sébastien Meunier,alain03@example.net,CH,social_media,2024-05-31
+CUST-0017,Isabelle Devaux,valentinoceane@example.net,BE,paid_search,2023-09-01
+CUST-0018,Michèle Neveu,valerie60@example.org,CH,organic,2026-03-09
+CUST-0019,Isaac Bouchet,oceanecollet@example.net,FR,email,2024-07-09
+CUST-0020,Simone Pages,edouardgermain@example.com,FR,social_media,2024-04-20
+CUST-0021,Nicole Vasseur,mbertin@example.org,CH,referral,2023-12-22
+CUST-0022,Capucine Charles,lucy11@example.com,CH,organic,2023-02-14
+CUST-0023,Laetitia Gros,lucie31@example.net,CA,referral,2022-04-16
+CUST-0024,André Muller de la Prévost,franckmuller@example.com,FR,email,2023-06-20
+CUST-0025,Jeanne Delorme,gbesson@example.net,FR,referral,2023-02-01
+CUST-0026,Gabrielle Sanchez-Dupont,fthierry@example.com,CH,referral,2026-02-09
+CUST-0027,André Berthelot-Lebreton,lamyalexandrie@example.com,CH,referral,2025-08-15
+CUST-0028,Simone Bègue-Laroche,qgillet@example.com,BE,organic,2022-06-23
+CUST-0029,Antoinette Noël,yhenry@example.com,FR,paid_search,2023-01-23
+CUST-0030,Odette Roy,lucvasseur@example.org,CH,organic,2022-11-08
+CUST-0031,Thibault Valentin-Letellier,fernandesmartin@example.net,BE,organic,2023-11-06
+CUST-0032,Antoinette Vaillant,laurentauguste@example.org,CA,social_media,2022-08-15
+CUST-0033,Édouard Nicolas,leon93@example.org,CA,social_media,2022-09-22
+CUST-0034,Luc-Antoine Delmas,margaret68@example.org,BE,social_media,2024-08-09
+CUST-0035,Christine Peron,eugene66@example.org,CH,paid_search,2023-06-09
+CUST-0036,Stéphane Valentin,bertrand48@example.com,CH,organic,2023-11-06
+CUST-0037,Eugène Leconte-Maillot,mpichon@example.net,SN,paid_search,2026-01-25
+CUST-0038,Denis Mahe de Traore,maryseweiss@example.com,SN,paid_search,2023-05-20
+CUST-0039,Théophile Auger,mdubois@example.org,BE,email,2024-05-30
+CUST-0040,Georges de la Berger,lebrunjeannine@example.net,CA,social_media,2025-06-26
+CUST-0041,Anne Richard Le Blanchet,chantalferreira@example.com,SN,paid_search,2022-05-09
+CUST-0042,Noël-Émile Weiss,ines75@example.net,CH,organic,2024-07-06
+CUST-0043,Franck du Garnier,simone62@example.net,BE,organic,2025-06-12
+CUST-0044,Anne Mace,davidroyer@example.org,CH,email,2022-08-04
+CUST-0045,Capucine Deschamps de la Boutin,aalexandre@example.net,CH,organic,2022-11-27
+CUST-0046,Claude Guillou,merlethomas@example.org,BE,referral,2024-06-23
+CUST-0047,Rémy Fernandez Le Bodin,yrichard@example.net,CH,paid_search,2024-12-29
+CUST-0048,Pauline Bonneau,cbernier@example.com,CA,email,2023-04-06
+CUST-0049,Bertrand Pages,paul69@example.net,CA,paid_search,2023-04-21
+CUST-0050,Diane Boulanger,lucedenis@example.com,CH,paid_search,2024-08-15
+CUST-0051,Stéphanie Paris,adele02@example.org,BE,referral,2025-06-23
+CUST-0052,Gérard Mallet de Daniel,marinemercier@example.com,SN,social_media,2025-12-01
+CUST-0053,Alexandrie Leroux,lucas56@example.com,SN,email,2025-09-11
+CUST-0054,Susanne Lacroix,eliseguillon@example.net,SN,email,2022-05-25
+CUST-0055,Eugène Nguyen,andree74@example.org,CH,paid_search,2026-01-17
+CUST-0056,Arthur Boyer-Royer,susanne85@example.org,BE,referral,2022-11-02
+CUST-0057,Noël Rivière,aimeetraore@example.org,CA,organic,2025-10-01
+CUST-0058,Alphonse Brun-Alves,andreetessier@example.org,FR,organic,2025-06-16
+CUST-0059,Colette Colin-Bertrand,coulonetienne@example.org,BE,paid_search,2025-05-04
+CUST-0060,Charlotte Evrard,jgeorges@example.net,CA,referral,2022-12-08
+CUST-0061,Henri Lefort,zoelombard@example.com,FR,email,2025-10-11
+CUST-0062,Emmanuel Lemaître,madeleineantoine@example.org,CA,referral,2024-07-13
+CUST-0063,Stéphanie de la Leleu,grenierthierry@example.com,CA,referral,2023-06-03
+CUST-0064,Claude Boulay,mariemartine@example.com,CH,referral,2022-12-18
+CUST-0065,Pauline Blondel,agnesmuller@example.org,FR,organic,2024-02-13
+CUST-0066,Brigitte Gomez,alex97@example.com,SN,social_media,2024-08-17
+CUST-0067,Julie Labbé,vdenis@example.net,CH,organic,2022-06-02
+CUST-0068,Frédérique Renaud,martinehernandez@example.com,CH,email,2023-08-16
+CUST-0069,Lucie Lévêque du Meyer,isaac16@example.net,BE,email,2026-02-24
+CUST-0070,Hugues-Jean Jourdan,weissalexandrie@example.com,FR,social_media,2024-04-08
+CUST-0071,Gabriel Jacob,juliede-oliveira@example.com,SN,paid_search,2022-12-04
+CUST-0072,Claudine Monnier,olivieragnes@example.com,SN,organic,2023-02-12
+CUST-0073,Henri Guyon,voisinamelie@example.net,CH,referral,2022-06-30
+CUST-0074,Paulette Perez,leclercroland@example.com,SN,paid_search,2025-04-28
+CUST-0075,Rémy Benard,aubrymatthieu@example.com,BE,social_media,2024-03-21
+CUST-0076,Marine Neveu Le Lelièvre,emmanuellemarty@example.org,BE,referral,2023-06-06
+CUST-0077,Odette Le Perrin,perezlaurence@example.com,SN,organic,2022-10-13
+CUST-0078,David de la Da Silva,qrodrigues@example.net,SN,social_media,2025-06-23
+CUST-0079,Danielle-Anne Caron,theophilebrunel@example.org,CA,organic,2025-08-21
+CUST-0080,Gabrielle Chevallier du Laroche,benjaminjulien@example.org,FR,social_media,2024-10-24
+CUST-0081,Vincent-Xavier Mace,andreevincent@example.com,CH,paid_search,2026-02-14
+CUST-0082,Vincent Pages,margot56@example.net,FR,paid_search,2025-02-27
+CUST-0083,Bertrand Traore,aimecharles@example.org,SN,organic,2025-03-19
+CUST-0084,Anne Mahe,agiraud@example.com,FR,email,2023-01-21
+CUST-0085,Xavier Blanchard du Camus,leducclaire@example.net,FR,referral,2025-12-05
+CUST-0086,Maggie Normand,hernandezelise@example.org,BE,paid_search,2025-01-26
+CUST-0087,Nath de Thomas,pauljacquot@example.net,CA,referral,2025-06-11
+CUST-0088,Guillaume-Zacharie Boucher,vbailly@example.net,BE,social_media,2025-05-06
+CUST-0089,Aimé Perrot du Becker,letellierfrancois@example.net,SN,referral,2025-05-20
+CUST-0090,Marcelle Payet,augustingodard@example.net,CA,paid_search,2022-10-05
+CUST-0091,Maggie-Cécile Legrand,allainjeannine@example.org,SN,paid_search,2023-12-11
+CUST-0092,Benoît Vallée du Pascal,guyonbrigitte@example.com,CH,email,2023-07-04
+CUST-0093,Jean Marchal-Cousin,turpinjean@example.net,CH,email,2022-12-24
+CUST-0094,Stéphanie Pichon,sylvie45@example.net,SN,email,2024-10-01
+CUST-0095,Philippe Rodriguez,qfoucher@example.com,FR,paid_search,2022-10-12
+CUST-0096,Agathe-Josette Lelièvre,remybrun@example.org,BE,organic,2022-10-18
+CUST-0097,Gérard Fischer,jgay@example.net,CH,organic,2023-08-31
+CUST-0098,Raymond Bouvier,igiraud@example.org,SN,referral,2023-01-27
+CUST-0099,Augustin Le Gros,tcharrier@example.net,BE,referral,2023-07-03
+CUST-0100,Philippe-Gabriel Hardy,rbigot@example.net,BE,organic,2024-08-15
+CUST-0101,Franck Dubois-Lefebvre,rouxantoinette@example.org,FR,organic,2025-03-25
+CUST-0102,Honoré Aubert,bmace@example.org,BE,organic,2025-04-05
+CUST-0103,Raymond-Henri Bègue,jourdaneugene@example.net,FR,social_media,2024-10-05
+CUST-0104,Thomas Joubert-Thomas,benoitlebreton@example.org,FR,referral,2023-01-15
+CUST-0105,Timothée Fischer Le Maréchal,thomasferrand@example.com,BE,social_media,2023-08-17
+CUST-0106,Alfred Martel,jturpin@example.com,CA,paid_search,2022-10-04
+CUST-0107,René de Mercier,noemilemoine@example.net,SN,paid_search,2025-01-05
+CUST-0108,Camille Ledoux,vincentcharles@example.org,SN,referral,2024-10-11
+CUST-0109,Lorraine Le Roux,suzanne44@example.net,CA,paid_search,2023-09-19
+CUST-0110,Audrey-Joséphine Lévy,raynaudxavier@example.com,CA,email,2022-07-16
+CUST-0111,Daniel du Fischer,diane98@example.com,BE,organic,2023-08-13
+CUST-0112,Honoré Boulay,louisethibault@example.net,FR,email,2023-04-07
+CUST-0113,Geneviève-Diane Torres,elecoq@example.net,CH,email,2025-10-18
+CUST-0114,Denis Le Fernandes,rhoareau@example.org,CA,email,2025-08-08
+CUST-0115,Maryse Marin,jdiallo@example.com,FR,organic,2024-08-18
+CUST-0116,Xavier Guérin-Delannoy,andreede-oliveira@example.org,FR,email,2026-03-14
+CUST-0117,Gabriel Gaudin Le Blanchet,gledoux@example.org,CH,organic,2025-01-09
+CUST-0118,Xavier-Henri Roche,pauline51@example.net,BE,paid_search,2024-06-07
+CUST-0119,Clémence Mathieu,laurence65@example.org,BE,referral,2025-01-04
+CUST-0120,Louis Blanchet,elisemarion@example.net,CA,paid_search,2023-07-03
+CUST-0121,Gérard Dumas,morenofranck@example.org,CA,paid_search,2024-08-25
+CUST-0122,Odette-Astrid Simon,eugenede-oliveira@example.net,CH,email,2022-12-11
+CUST-0123,Bernadette Bonnin,lelievreconstance@example.org,BE,organic,2023-09-30
+CUST-0124,Henri Lesage,alain21@example.net,CA,referral,2024-01-19
+CUST-0125,Marcel Guyot-Diaz,fredericmarie@example.org,FR,organic,2024-01-07
+CUST-0126,Marcel Joseph,rrolland@example.org,SN,organic,2022-03-26
+CUST-0127,Emmanuel Collet,wauger@example.com,FR,paid_search,2025-06-01
+CUST-0128,Pierre Monnier,teixeirapauline@example.net,BE,email,2022-10-07
+CUST-0129,Olivie Muller,pierreconstance@example.net,CA,email,2022-10-15
+CUST-0130,Madeleine Perrin,descampsarthur@example.org,BE,email,2025-02-07
+CUST-0131,Clémence de la Renard,qnoel@example.net,FR,paid_search,2024-07-22
+CUST-0132,Gabriel Launay-Mahe,gauthierguillaume@example.net,CA,organic,2026-01-17
+CUST-0133,Henri Hebert,zadam@example.net,CA,social_media,2023-06-26
+CUST-0134,Claire Le Picard,idenis@example.com,CA,social_media,2024-06-03
+CUST-0135,Gilles Lemaître,ufrancois@example.net,CA,referral,2024-05-21
+CUST-0136,Roland Schmitt,rdelorme@example.org,CA,paid_search,2023-09-01
+CUST-0137,Célina du Carre,ocaron@example.net,BE,social_media,2023-12-14
+CUST-0138,Alexandre-François Roux,andreroyer@example.com,BE,organic,2026-02-08
+CUST-0139,Laure Lebon,nicolas04@example.com,SN,referral,2025-12-21
+CUST-0140,Martin Lemaître,wfaivre@example.com,FR,social_media,2024-12-08
+CUST-0141,Jeanne Dumas Le Colin,colettemoulin@example.com,FR,organic,2026-03-02
+CUST-0142,Nicole Lecomte,eugenenguyen@example.com,SN,email,2025-03-13
+CUST-0143,Agathe Guyon,virginie30@example.net,SN,referral,2023-09-07
+CUST-0144,Charles Léger-Breton,valentine25@example.net,BE,organic,2023-03-13
+CUST-0145,Louis Leroux,kprevost@example.org,SN,organic,2024-09-22
+CUST-0146,Noémi Le Laporte,gerard69@example.org,BE,organic,2026-03-15
+CUST-0147,Pénélope-Joséphine Breton,colette41@example.com,SN,organic,2024-12-29
+CUST-0148,Nathalie Teixeira,reyalix@example.net,BE,email,2025-08-02
+CUST-0149,Christophe Martineau,henrisalmon@example.net,FR,referral,2022-08-08
+CUST-0150,Josette Fernandes,susanne54@example.com,BE,referral,2023-02-21
+CUST-0151,Emmanuelle-Alexandrie Barbier,mariemeyer@example.net,SN,organic,2022-07-24
+CUST-0152,Françoise Martinez,zthomas@example.net,SN,organic,2025-10-12
+CUST-0153,Charlotte Descamps de la Da Silva,laurent23@example.org,CA,referral,2022-11-19
+CUST-0154,Joseph-Honoré Boyer,adelaide90@example.org,SN,referral,2024-04-08
+CUST-0155,Frédérique Fernandez,louisemerle@example.net,CH,social_media,2026-02-15
+CUST-0156,Lucy Valette,lmarechal@example.net,BE,social_media,2026-01-08
+CUST-0157,Simone Bouvier,xbernier@example.com,BE,social_media,2024-04-02
+CUST-0158,Astrid Briand,bclerc@example.com,CA,paid_search,2023-09-01
+CUST-0159,Cécile Guérin,charles94@example.net,CH,email,2022-06-19
+CUST-0160,Suzanne Da Silva,carolineblanchet@example.com,CH,organic,2025-12-26
+CUST-0161,Alexandrie Breton,mpicard@example.com,FR,email,2022-06-02
+CUST-0162,Julien Lucas de la Chevallier,ponsthierry@example.org,SN,referral,2024-05-13
+CUST-0163,Alexandre Bertrand,qmunoz@example.com,FR,organic,2025-07-18
+CUST-0164,Alexandre Lemaire,lecomtedorothee@example.net,SN,paid_search,2025-04-30
+CUST-0165,Grégoire Lemaître,jules59@example.net,SN,social_media,2022-08-05
+CUST-0166,Adrien Neveu,patrick75@example.org,BE,social_media,2023-08-02
+CUST-0167,Alice Charles,anaisgautier@example.org,FR,paid_search,2025-05-09
+CUST-0168,Aimée Picard,thibaultmartine@example.org,CH,social_media,2023-06-27
+CUST-0169,Augustin Rolland,idiallo@example.net,BE,email,2022-08-11
+CUST-0170,Suzanne Descamps,philippe91@example.net,SN,social_media,2023-10-21
+CUST-0171,Claudine Prévost,piresstephane@example.org,SN,referral,2023-10-12
+CUST-0172,Charles Jean,odettemendes@example.com,FR,referral,2025-11-12
+CUST-0173,Andrée Grenier,imarechal@example.com,CH,organic,2024-09-14
+CUST-0174,Jules Breton de la Dumont,agoncalves@example.net,BE,social_media,2024-04-03
+CUST-0175,Agathe Renaud de la Germain,edouarddijoux@example.org,FR,organic,2025-08-18
+CUST-0176,Thibault Morvan,michelerousseau@example.com,SN,paid_search,2023-08-28
+CUST-0177,Gabriel du Aubert,edithpoirier@example.net,CH,social_media,2023-02-27
+CUST-0178,Robert Richard de Lebon,ndurand@example.net,SN,paid_search,2025-05-16
+CUST-0179,Emmanuel-Bertrand Delorme,nicole68@example.net,CH,paid_search,2024-06-29
+CUST-0180,Camille Gosselin,audrey27@example.net,CH,referral,2023-05-14
+CUST-0181,Maggie Collet,anouk29@example.org,CA,social_media,2026-03-08
+CUST-0182,Étienne Delattre-Launay,uphilippe@example.net,FR,organic,2025-11-23
+CUST-0183,Honoré Pasquier,louis31@example.com,CA,social_media,2022-07-25
+CUST-0184,Benoît Dias,andregilbert@example.org,FR,organic,2023-12-28
+CUST-0185,Lucie Pires du Renaud,lecoqwilliam@example.org,CH,paid_search,2024-12-08
+CUST-0186,Thierry Bailly,lopezjulien@example.net,CH,paid_search,2024-11-23
+CUST-0187,Robert Guérin,znguyen@example.com,CA,referral,2024-03-19
+CUST-0188,Anastasie Neveu,opasquier@example.net,CA,referral,2023-05-22
+CUST-0189,Michelle du Masson,sylvie87@example.org,FR,organic,2025-05-15
+CUST-0190,René de la Normand,adele04@example.net,FR,paid_search,2022-06-24
+CUST-0191,Michelle-Gabrielle Lemonnier,julietteboulanger@example.org,SN,organic,2022-06-05
+CUST-0192,Maurice Bernier,anoukpires@example.com,CH,referral,2022-05-25
+CUST-0193,Anastasie-Joséphine Ledoux,tmoulin@example.com,SN,paid_search,2023-12-09
+CUST-0194,Noël Albert,qmahe@example.net,CA,paid_search,2022-06-16
+CUST-0195,Zacharie Grondin,david92@example.net,FR,social_media,2023-07-25
+CUST-0196,Jacques de la Navarro,gabrielle23@example.org,CH,organic,2024-02-12
+CUST-0197,Olivier Girard,halexandre@example.org,CH,paid_search,2024-10-30
+CUST-0198,André de la Sauvage,prevosttherese@example.net,BE,organic,2022-12-17
+CUST-0199,Denis Labbé,augustinnormand@example.net,CH,referral,2023-01-26
+CUST-0200,Élise Robin,picardmarc@example.org,CA,referral,2023-04-01
+CUST-0201,Jeanne du Traore,zhamon@example.net,BE,paid_search,2022-05-28
+CUST-0202,Jeanne Roger Le Gimenez,benoit11@example.org,BE,paid_search,2026-01-20
+CUST-0203,Olivier Delorme,christianeroussel@example.net,CA,organic,2025-03-07
+CUST-0204,Inès Bonneau,josette16@example.org,BE,social_media,2022-08-24
+CUST-0205,Mathilde Charpentier de Loiseau,susanneleblanc@example.com,CA,paid_search,2025-02-14
+CUST-0206,Augustin-Martin Lombard,isanchez@example.com,CH,paid_search,2023-07-28
+CUST-0207,Matthieu Coulon,fboucher@example.com,FR,email,2025-10-10
+CUST-0208,Paul Leclercq de la Loiseau,gillesluc@example.org,FR,email,2022-04-09
+CUST-0209,David-André Hubert,fontainethomas@example.org,BE,paid_search,2023-01-19
+CUST-0210,Joseph Goncalves-Humbert,marc49@example.com,CA,social_media,2025-10-06
+CUST-0211,Benoît Laurent,sylvie80@example.com,CH,paid_search,2025-10-18
+CUST-0212,Émilie Boulay,yvesbonneau@example.org,BE,organic,2022-09-28
+CUST-0213,Célina Laine,gilletthibaut@example.net,BE,email,2024-07-21
+CUST-0214,Gilbert Le Gall,julesroy@example.com,CH,social_media,2023-01-12
+CUST-0215,Olivier-Jules Giraud,jeanfaure@example.net,FR,social_media,2022-11-16
+CUST-0216,Yves-Édouard Bertin,manon86@example.org,CH,referral,2023-04-10
+CUST-0217,Margaux Lévy,denisemasse@example.org,CA,referral,2022-10-26
+CUST-0218,Camille Hubert,francois56@example.org,CH,organic,2023-07-24
+CUST-0219,Sophie Masse,fgoncalves@example.org,FR,social_media,2024-12-11
+CUST-0220,Lucas de Berthelot,laurent90@example.org,BE,referral,2024-05-17
+CUST-0221,Marcelle Michaud,schmittmarcel@example.net,CH,organic,2024-06-28
+CUST-0222,Denise Descamps,madeleinevaillant@example.com,FR,referral,2023-08-18
+CUST-0223,Astrid Lambert-Vaillant,odettelegendre@example.org,CA,social_media,2022-08-13
+CUST-0224,Édouard Brunel,parissylvie@example.com,CH,email,2022-04-10
+CUST-0225,Sébastien Lemoine,margot07@example.org,SN,referral,2026-01-01
+CUST-0226,Raymond Blondel,aimeemoulin@example.net,FR,email,2026-01-28
+CUST-0227,Pénélope Royer,luciemarie@example.org,SN,paid_search,2024-09-01
+CUST-0228,Adélaïde Dupuy,audreyboyer@example.com,CH,organic,2024-07-26
+CUST-0229,Madeleine Normand-Bouvier,jacqueline66@example.com,CA,organic,2023-09-24
+CUST-0230,Henri-Bernard Teixeira,tristanduval@example.net,SN,referral,2023-05-04
+CUST-0231,Zoé Rousset,mauricelucy@example.net,BE,social_media,2024-06-07
+CUST-0232,Joseph Da Costa,gaudincamille@example.com,CA,organic,2022-12-30
+CUST-0233,Jacques David,augustin22@example.org,CH,referral,2024-04-05
+CUST-0234,Isaac-Benoît Laurent,amelietessier@example.com,CH,organic,2023-10-04
+CUST-0235,Augustin du Gomez,gerardrobert@example.org,CH,referral,2024-06-18
+CUST-0236,Lucy-Chantal Guyon,blinjules@example.net,CH,email,2024-12-31
+CUST-0237,Chantal Collet-Bouvier,alexandre08@example.org,CH,email,2026-03-16
+CUST-0238,Inès du Boutin,nathalie16@example.com,CH,referral,2025-07-24
+CUST-0239,Antoine Rodriguez,madeleine39@example.net,BE,paid_search,2023-11-12
+CUST-0240,Alexandrie-Caroline Camus,corinnemorvan@example.org,CA,email,2023-12-31
+CUST-0241,Laurence Moreau-Gay,madeleinerenaud@example.com,BE,referral,2023-10-26
+CUST-0242,Denis Le Valette,augersuzanne@example.org,SN,social_media,2022-03-26
+CUST-0243,Jérôme Rivière,milletelisabeth@example.com,CA,referral,2023-11-06
+CUST-0244,Thierry Fernandez-Da Silva,antoine59@example.org,FR,social_media,2025-07-26
+CUST-0245,Raymond-Augustin Hervé,cdufour@example.org,CH,paid_search,2025-01-09
+CUST-0246,Clémence Mallet,brigittejulien@example.net,CA,referral,2022-03-26
+CUST-0247,Hugues Pruvost,rochehenri@example.net,SN,social_media,2022-05-16
+CUST-0248,Frédérique Adam,ubesson@example.org,CA,email,2023-03-02
+CUST-0249,Émile Ferrand,joubertbernard@example.org,CA,paid_search,2025-04-16
+CUST-0250,Luc Berger Le Barbe,suzanne40@example.org,SN,email,2025-08-27
+CUST-0251,Maryse Chevalier de Dubois,davidalexandre@example.org,BE,organic,2025-06-14
+CUST-0252,Timothée du Lamy,eric16@example.net,CH,referral,2023-04-20
+CUST-0253,Luc Regnier-Weber,ocoste@example.net,SN,social_media,2024-09-25
+CUST-0254,Valérie Rémy,agneshebert@example.net,FR,paid_search,2025-11-23
+CUST-0255,Frédéric de la Chevallier,ddumas@example.net,CH,paid_search,2025-02-20
+CUST-0256,Honoré Chartier,ddijoux@example.net,BE,paid_search,2023-05-20
+CUST-0257,André-Bertrand Didier,georges80@example.com,FR,organic,2022-12-05
+CUST-0258,Philippe Lévy,tpaul@example.org,BE,email,2025-12-23
+CUST-0259,David Monnier,blotphilippine@example.org,SN,organic,2026-01-15
+CUST-0260,Christelle Lefort-Morel,laurent19@example.org,CA,email,2023-08-03
+CUST-0261,Henri Moreno,ztorres@example.org,SN,paid_search,2025-09-05
+CUST-0262,Bertrand de Colas,elodie91@example.net,CA,email,2022-10-21
+CUST-0263,Diane Joubert,hlemaire@example.com,CA,paid_search,2022-07-01
+CUST-0264,Henri Vidal,timotheemarty@example.org,BE,organic,2025-04-07
+CUST-0265,Denis-Patrick Mary,celinadavid@example.com,FR,email,2023-10-01
+CUST-0266,Madeleine Gilbert,bertrandgoncalves@example.org,BE,paid_search,2024-02-18
+CUST-0267,Louis Perret,marine21@example.com,SN,email,2024-12-19
+CUST-0268,Guillaume Hardy,claudineprevost@example.net,FR,referral,2025-08-12
+CUST-0269,Gilbert Schmitt,nauger@example.net,BE,organic,2023-09-23
+CUST-0270,Denise Pascal,juliepetit@example.net,CA,paid_search,2025-08-02
+CUST-0271,Pierre-Emmanuel Bazin,claudinerolland@example.com,CA,referral,2024-08-27
+CUST-0272,Honoré-Raymond Arnaud,rcaron@example.net,SN,referral,2025-07-29
+CUST-0273,Monique Foucher,tpotier@example.org,CH,email,2023-08-02
+CUST-0274,Michel Poulain-Gomez,marine06@example.com,SN,referral,2023-09-22
+CUST-0275,Laure Allard,anastasielebrun@example.org,CA,referral,2023-03-20
+CUST-0276,Antoinette Boutin,catherine66@example.net,CA,paid_search,2024-01-12
+CUST-0277,Charlotte Goncalves,xavierhumbert@example.org,CA,email,2025-03-04
+CUST-0278,Pénélope Perrin,catherinewagner@example.net,CH,paid_search,2023-03-01
+CUST-0279,Thibaut Antoine,danieldumont@example.org,CH,referral,2024-03-21
+CUST-0280,Victoire Nguyen-Bertrand,aimee55@example.com,CA,paid_search,2025-08-09
+CUST-0281,Guy Gomes,vgonzalez@example.com,CH,email,2025-01-15
+CUST-0282,Christophe de Garcia,le-gallmartin@example.com,FR,social_media,2024-05-13
+CUST-0283,Thérèse Moulin de la Delorme,charles55@example.net,BE,social_media,2023-03-28
+CUST-0284,Élise Caron,arnaudeleger@example.org,CH,social_media,2026-02-01
+CUST-0285,Clémence Pages,vguillet@example.net,SN,organic,2024-11-02
+CUST-0286,Susan Mallet,morvanalexandria@example.com,BE,paid_search,2025-06-24
+CUST-0287,Marthe de la Pineau,julien28@example.com,BE,email,2024-05-14
+CUST-0288,Jeannine Jacob,guillaume24@example.net,BE,paid_search,2022-12-26
+CUST-0289,Gilbert Leclercq-Charles,pierrelefort@example.org,FR,email,2022-06-18
+CUST-0290,Mathilde Lemaire,jbruneau@example.net,CA,social_media,2024-02-20
+CUST-0291,Benoît Alexandre,anouk63@example.com,SN,email,2025-08-07
+CUST-0292,Christophe Weber,le-rouxsylvie@example.com,CA,organic,2024-07-20
+CUST-0293,Patricia Blanchard,lcolin@example.org,BE,email,2022-05-10
+CUST-0294,Odette Prévost-Dupont,diane64@example.org,CA,referral,2023-11-16
+CUST-0295,Alice Meyer,noemi07@example.net,FR,referral,2026-01-26
+CUST-0296,Aimé Gomez,gabrielle10@example.net,CA,email,2022-11-25
+CUST-0297,Juliette Marin,pruvostvalentine@example.net,FR,social_media,2025-10-21
+CUST-0298,Patricia Rodrigues,andreblin@example.org,CH,email,2023-05-25
+CUST-0299,Lucy Samson-Delmas,adelaideraynaud@example.org,CA,referral,2022-05-25
+CUST-0300,Noël Lemonnier,ale-goff@example.org,SN,referral,2023-12-07

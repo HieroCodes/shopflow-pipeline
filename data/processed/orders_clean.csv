@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,order_date,quantity,amount,currency,status,source,is_negative_amount,total_eur
+ORD-001,CUST-0001,PROD-001,2023-01-15,1,999.0,EUR,completed,legacy_csv,False,999.0
+ORD-002,CUST-0002,PROD-002,2023-02-20,2,998.0,EUR,completed,legacy_csv,False,1996.0
+ORD-003,CUST-0003,PROD-003,2023-03-15,1,29.99,EUR,cancelled,legacy_csv,False,29.99
+ORD-004,CUST-0004,PROD-004,2023-04-14,3,-50.0,EUR,completed,legacy_csv,True,-150.0
+ORD-005,CUST-0001,PROD-001,2024-03-10,1,1011.08,EUR,completed,api_json,False,1011.08

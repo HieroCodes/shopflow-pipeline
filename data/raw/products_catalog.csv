@@ -1,0 +1,201 @@
+product_id,name,category,vendor_id,base_price_eur
+PROD-0001,Le plaisir d'innover autrement,Clothing,vendor_016,490.3
+PROD-0002,Le droit d'innover en toute tranquilité,Electronics,vendor_013,391.52
+PROD-0003,L'art de concrétiser vos projets en toute tranquilité,sports,vendor_005,169.05
+PROD-0004,Le pouvoir d'atteindre vos buts de manière sûre,FOOD,vendor_019,535.92
+PROD-0005,Le confort de louer de manière efficace,FOOD,vendor_014,
+PROD-0006,Le pouvoir de rouler à sa source,ELEC,vendor_009,866.65
+PROD-0007,L'assurance de changer naturellement,Home,vendor_011,330.39
+PROD-0008,L'assurance d'atteindre vos buts à la pointe,Home,vendor_014,281.59
+PROD-0009,La possibilité de changer à sa source,clothing,vendor_018,834.9
+PROD-0010,Le plaisir d'avancer à l'état pur,Electronics,vendor_003,998.91
+PROD-0011,Le confort d'innover à sa source,Sports,vendor_008,
+PROD-0012,Le droit d'évoluer à sa source,Clothing,vendor_008,839.19
+PROD-0013,La possibilité d'innover de manière sûre,ELEC,vendor_007,475.72
+PROD-0014,Le confort de louer à sa source,HOME,vendor_006,700.27
+PROD-0015,Le confort de changer plus facilement,FOOD,vendor_004,608.6
+PROD-0016,L'art de changer de manière sûre,ELEC,vendor_001,963.93
+PROD-0017,L'art d'évoluer plus rapidement,clothing,vendor_013,577.34
+PROD-0018,L'assurance d'atteindre vos buts plus facilement,Home,vendor_019,940.82
+PROD-0019,L'art d'évoluer autrement,sports,vendor_010,830.59
+PROD-0020,L'art de louer sans soucis,Sports,vendor_019,601.81
+PROD-0021,La liberté de louer plus rapidement,Electronics,vendor_012,350.12
+PROD-0022,L'assurance de louer à l'état pur,electronic,vendor_014,507.93
+PROD-0023,La liberté d'atteindre vos buts plus rapidement,HOME,vendor_015,109.91
+PROD-0024,L'avantage d'innover plus rapidement,sports,vendor_017,157.07
+PROD-0025,Le pouvoir d'innover à la pointe,Sports,vendor_018,273.46
+PROD-0026,Le confort d'évoluer à l'état pur,HOME,vendor_019,467.08
+PROD-0027,Le droit de rouler avant-tout,clothing,vendor_003,325.37
+PROD-0028,La possibilité d'évoluer naturellement,clothing,vendor_015,881.34
+PROD-0029,L'avantage de louer naturellement,FOOD,vendor_001,611.67
+PROD-0030,La liberté d'avancer de manière sûre,HOME,vendor_007,850.85
+PROD-0031,L'assurance de concrétiser vos projets à la pointe,CLOTH,vendor_020,798.05
+PROD-0032,Le droit de concrétiser vos projets sans soucis,sports,vendor_017,879.83
+PROD-0033,Le plaisir de rouler à sa source,Clothing,vendor_016,90.1
+PROD-0034,L'avantage de concrétiser vos projets en toute tranquilité,Food,vendor_016,758.62
+PROD-0035,L'art d'innover de manière efficace,HOME,vendor_008,
+PROD-0036,L'art d'évoluer avant-tout,Home,vendor_019,692.64
+PROD-0037,Le droit d'avancer à l'état pur,CLOTH,vendor_014,475.42
+PROD-0038,La possibilité d'innover de manière sûre,sports,vendor_015,552.09
+PROD-0039,Le droit de concrétiser vos projets naturellement,clothing,vendor_007,309.78
+PROD-0040,La possibilité de louer de manière efficace,CLOTH,vendor_006,123.84
+PROD-0041,L'avantage de concrétiser vos projets plus facilement,Clothing,vendor_019,220.09
+PROD-0042,L'avantage de changer à l'état pur,Food,vendor_007,598.21
+PROD-0043,L'avantage d'évoluer plus rapidement,clothing,vendor_001,231.12
+PROD-0044,La liberté d'évoluer de manière sûre,sports,vendor_002,535.93
+PROD-0045,L'art d'atteindre vos buts à sa source,Food,vendor_016,295.38
+PROD-0046,L'avantage d'atteindre vos buts sans soucis,electronic,vendor_016,872.48
+PROD-0047,Le pouvoir d'atteindre vos buts sans soucis,HOME,vendor_002,442.83
+PROD-0048,L'art de concrétiser vos projets de manière efficace,clothing,vendor_003,940.42
+PROD-0049,La possibilité d'évoluer en toute tranquilité,Home,vendor_002,493.8
+PROD-0050,Le confort d'avancer plus facilement,ELEC,vendor_010,153.3
+PROD-0051,Le droit d'avancer à la pointe,electronic,vendor_014,992.95
+PROD-0052,Le confort d'évoluer plus rapidement,FOOD,vendor_017,597.55
+PROD-0053,Le droit d'atteindre vos buts en toute tranquilité,Home,vendor_019,452.81
+PROD-0054,L'art de concrétiser vos projets naturellement,Home,vendor_020,308.55
+PROD-0055,Le pouvoir d'avancer de manière efficace,sports,vendor_007,103.64
+PROD-0056,L'art d'atteindre vos buts plus rapidement,clothing,vendor_006,661.47
+PROD-0057,Le plaisir d'innover sans soucis,Food,vendor_015,
+PROD-0058,Le confort d'évoluer avant-tout,sports,vendor_008,595.25
+PROD-0059,Le droit d'atteindre vos buts plus rapidement,clothing,vendor_015,707.71
+PROD-0060,Le pouvoir d'innover de manière efficace,electronic,vendor_019,688.26
+PROD-0061,La liberté d'avancer à la pointe,Sports,vendor_004,804.08
+PROD-0062,Le plaisir de louer de manière sûre,Food,vendor_009,228.46
+PROD-0063,Le droit d'innover plus rapidement,ELEC,vendor_010,75.98
+PROD-0064,L'art de changer sans soucis,FOOD,vendor_010,749.46
+PROD-0065,Le confort d'évoluer à la pointe,HOME,vendor_013,128.61
+PROD-0066,L'art de changer autrement,clothing,vendor_003,502.47
+PROD-0067,La liberté de rouler de manière efficace,FOOD,vendor_011,44.62
+PROD-0068,Le pouvoir de concrétiser vos projets autrement,FOOD,vendor_019,
+PROD-0069,La liberté d'atteindre vos buts naturellement,FOOD,vendor_009,950.08
+PROD-0070,L'assurance de louer plus rapidement,FOOD,vendor_016,44.99
+PROD-0071,Le pouvoir d'innover en toute tranquilité,Food,vendor_006,652.6
+PROD-0072,La liberté de louer plus facilement,FOOD,vendor_003,438.27
+PROD-0073,La liberté d'avancer à la pointe,HOME,vendor_004,350.87
+PROD-0074,Le plaisir de changer de manière sûre,ELEC,vendor_010,332.82
+PROD-0075,Le pouvoir d'avancer de manière efficace,Sports,vendor_018,944.52
+PROD-0076,Le droit d'évoluer naturellement,Electronics,vendor_011,457.1
+PROD-0077,Le confort d'innover naturellement,electronic,vendor_017,969.36
+PROD-0078,Le plaisir d'évoluer en toute tranquilité,Electronics,vendor_014,658.71
+PROD-0079,Le pouvoir d'évoluer avant-tout,Electronics,vendor_016,191.46
+PROD-0080,La liberté d'avancer à la pointe,Sports,vendor_009,
+PROD-0081,L'assurance de rouler à sa source,Food,vendor_016,135.23
+PROD-0082,L'assurance de rouler de manière efficace,electronic,vendor_008,33.7
+PROD-0083,L'art de rouler avant-tout,sports,vendor_018,162.43
+PROD-0084,Le pouvoir d'avancer de manière efficace,Home,vendor_004,97.65
+PROD-0085,L'art d'évoluer avant-tout,HOME,vendor_005,946.38
+PROD-0086,Le confort d'avancer de manière sûre,HOME,vendor_009,932.06
+PROD-0087,La possibilité d'innover à la pointe,Home,vendor_008,834.72
+PROD-0088,L'avantage de changer autrement,HOME,vendor_020,552.96
+PROD-0089,Le confort d'atteindre vos buts à sa source,Food,vendor_003,746.81
+PROD-0090,Le confort d'avancer en toute tranquilité,clothing,vendor_011,773.04
+PROD-0091,La liberté d'évoluer sans soucis,Food,vendor_010,
+PROD-0092,Le pouvoir d'atteindre vos buts sans soucis,FOOD,vendor_005,581.44
+PROD-0093,L'avantage de concrétiser vos projets autrement,HOME,vendor_018,540.35
+PROD-0094,L'art de concrétiser vos projets à sa source,Food,vendor_007,379.95
+PROD-0095,Le plaisir d'innover de manière sûre,sports,vendor_014,242.37
+PROD-0096,Le plaisir d'évoluer à sa source,Electronics,vendor_013,321.27
+PROD-0097,La possibilité d'avancer de manière efficace,Home,vendor_005,987.48
+PROD-0098,La possibilité d'évoluer à l'état pur,HOME,vendor_019,964.04
+PROD-0099,L'art de rouler à sa source,CLOTH,vendor_015,869.48
+PROD-0100,Le plaisir de concrétiser vos projets avant-tout,electronic,vendor_005,527.8
+PROD-0101,Le confort de concrétiser vos projets à sa source,Home,vendor_003,870.71
+PROD-0102,Le confort d'innover en toute tranquilité,HOME,vendor_020,781.84
+PROD-0103,La possibilité de rouler à sa source,sports,vendor_011,
+PROD-0104,Le pouvoir d'innover à sa source,Sports,vendor_011,859.19
+PROD-0105,Le plaisir d'innover naturellement,Sports,vendor_018,719.41
+PROD-0106,L'assurance de concrétiser vos projets de manière efficace,Electronics,vendor_010,618.75
+PROD-0107,Le plaisir de rouler naturellement,Clothing,vendor_004,747.29
+PROD-0108,L'art de louer de manière sûre,Sports,vendor_006,704.67
+PROD-0109,Le droit d'évoluer à la pointe,sports,vendor_011,
+PROD-0110,La possibilité de rouler plus rapidement,Electronics,vendor_005,296.61
+PROD-0111,Le pouvoir d'avancer à sa source,Clothing,vendor_006,532.98
+PROD-0112,L'assurance d'avancer sans soucis,ELEC,vendor_013,179.02
+PROD-0113,Le confort de louer à l'état pur,FOOD,vendor_019,684.04
+PROD-0114,Le plaisir de louer de manière sûre,ELEC,vendor_015,235.8
+PROD-0115,La liberté d'atteindre vos buts de manière sûre,clothing,vendor_015,667.84
+PROD-0116,L'assurance de concrétiser vos projets à l'état pur,clothing,vendor_015,678.55
+PROD-0117,La possibilité d'innover en toute tranquilité,CLOTH,vendor_014,986.73
+PROD-0118,Le pouvoir de rouler à la pointe,sports,vendor_007,253.6
+PROD-0119,Le droit d'évoluer plus facilement,Home,vendor_013,853.22
+PROD-0120,Le plaisir de changer à la pointe,FOOD,vendor_010,361.81
+PROD-0121,L'art d'avancer à sa source,Electronics,vendor_009,977.08
+PROD-0122,La possibilité d'atteindre vos buts sans soucis,Electronics,vendor_002,567.53
+PROD-0123,Le plaisir de changer de manière sûre,FOOD,vendor_010,745.7
+PROD-0124,La liberté de changer plus rapidement,Clothing,vendor_007,608.42
+PROD-0125,L'assurance de concrétiser vos projets sans soucis,FOOD,vendor_005,254.12
+PROD-0126,L'assurance d'atteindre vos buts de manière sûre,Sports,vendor_002,101.58
+PROD-0127,La liberté d'atteindre vos buts plus facilement,clothing,vendor_012,
+PROD-0128,La possibilité d'évoluer autrement,sports,vendor_011,135.62
+PROD-0129,Le pouvoir d'avancer de manière sûre,sports,vendor_018,418.01
+PROD-0130,La liberté de louer plus facilement,CLOTH,vendor_006,532.67
+PROD-0131,Le confort d'avancer de manière efficace,clothing,vendor_010,913.56
+PROD-0132,Le plaisir d'atteindre vos buts de manière sûre,sports,vendor_015,870.17
+PROD-0133,Le pouvoir d'atteindre vos buts naturellement,electronic,vendor_013,144.91
+PROD-0134,L'assurance d'évoluer de manière efficace,Food,vendor_001,368.58
+PROD-0135,Le plaisir de concrétiser vos projets de manière sûre,clothing,vendor_009,538.35
+PROD-0136,Le droit d'évoluer de manière efficace,FOOD,vendor_012,383.74
+PROD-0137,L'assurance d'atteindre vos buts à l'état pur,electronic,vendor_020,675.79
+PROD-0138,Le plaisir de louer à sa source,Food,vendor_003,331.04
+PROD-0139,L'art d'évoluer à la pointe,Sports,vendor_010,823.91
+PROD-0140,Le confort d'atteindre vos buts plus facilement,Sports,vendor_002,410.85
+PROD-0141,La liberté de louer à l'état pur,clothing,vendor_008,994.95
+PROD-0142,Le droit d'atteindre vos buts avant-tout,Food,vendor_018,139.85
+PROD-0143,Le droit de rouler de manière efficace,Home,vendor_014,588.82
+PROD-0144,Le pouvoir de changer plus facilement,Sports,vendor_014,103.43
+PROD-0145,L'assurance de louer autrement,clothing,vendor_015,37.52
+PROD-0146,L'avantage de changer autrement,HOME,vendor_004,949.85
+PROD-0147,L'avantage d'innover en toute tranquilité,Sports,vendor_012,370.13
+PROD-0148,Le plaisir d'innover sans soucis,Electronics,vendor_004,400.75
+PROD-0149,Le confort d'atteindre vos buts en toute tranquilité,HOME,vendor_020,96.12
+PROD-0150,L'assurance de rouler de manière efficace,Electronics,vendor_005,55.28
+PROD-0151,La possibilité d'avancer plus rapidement,FOOD,vendor_018,208.97
+PROD-0152,L'art de concrétiser vos projets autrement,Clothing,vendor_008,587.86
+PROD-0153,L'avantage de louer naturellement,CLOTH,vendor_020,774.72
+PROD-0154,L'assurance d'atteindre vos buts en toute tranquilité,Electronics,vendor_005,280.61
+PROD-0155,Le confort de concrétiser vos projets de manière efficace,Food,vendor_001,254.15
+PROD-0156,La liberté de changer à la pointe,ELEC,vendor_008,19.77
+PROD-0157,Le confort d'innover naturellement,FOOD,vendor_002,326.83
+PROD-0158,Le confort d'atteindre vos buts plus facilement,ELEC,vendor_003,742.27
+PROD-0159,Le droit d'atteindre vos buts autrement,HOME,vendor_019,450.59
+PROD-0160,Le confort d'atteindre vos buts à sa source,electronic,vendor_020,454.29
+PROD-0161,L'art d'avancer plus rapidement,Electronics,vendor_017,727.88
+PROD-0162,Le plaisir de louer en toute tranquilité,clothing,vendor_002,460.29
+PROD-0163,Le droit de concrétiser vos projets naturellement,HOME,vendor_004,847.21
+PROD-0164,L'assurance d'évoluer naturellement,HOME,vendor_003,713.13
+PROD-0165,L'avantage d'innover sans soucis,CLOTH,vendor_009,
+PROD-0166,La possibilité de concrétiser vos projets sans soucis,FOOD,vendor_011,634.28
+PROD-0167,Le confort de rouler en toute tranquilité,Home,vendor_015,993.66
+PROD-0168,Le confort d'atteindre vos buts sans soucis,Food,vendor_004,
+PROD-0169,Le confort d'innover à l'état pur,Sports,vendor_007,652.01
+PROD-0170,La possibilité de louer de manière efficace,Home,vendor_011,453.85
+PROD-0171,L'avantage de louer plus rapidement,HOME,vendor_011,401.34
+PROD-0172,L'art de louer sans soucis,Home,vendor_005,315.65
+PROD-0173,Le plaisir de louer à sa source,Sports,vendor_003,
+PROD-0174,L'avantage de louer plus facilement,electronic,vendor_012,434.29
+PROD-0175,L'assurance d'évoluer de manière efficace,ELEC,vendor_018,558.03
+PROD-0176,Le confort de changer avant-tout,Food,vendor_012,332.67
+PROD-0177,L'avantage d'atteindre vos buts plus facilement,Sports,vendor_002,940.48
+PROD-0178,Le droit de changer naturellement,clothing,vendor_019,601.81
+PROD-0179,La liberté d'évoluer plus facilement,Food,vendor_008,216.46
+PROD-0180,Le pouvoir de changer à l'état pur,electronic,vendor_004,353.01
+PROD-0181,L'art de louer sans soucis,clothing,vendor_018,575.66
+PROD-0182,Le confort de changer plus facilement,FOOD,vendor_001,614.89
+PROD-0183,L'avantage d'avancer sans soucis,FOOD,vendor_009,928.51
+PROD-0184,L'avantage d'avancer plus facilement,Electronics,vendor_010,184.33
+PROD-0185,La possibilité d'avancer à l'état pur,CLOTH,vendor_005,353.92
+PROD-0186,Le pouvoir de louer autrement,FOOD,vendor_001,
+PROD-0187,L'avantage d'avancer de manière efficace,electronic,vendor_014,746.64
+PROD-0188,Le confort d'évoluer avant-tout,HOME,vendor_011,343.85
+PROD-0189,L'avantage d'avancer à sa source,FOOD,vendor_005,597.65
+PROD-0190,Le confort d'atteindre vos buts plus rapidement,ELEC,vendor_003,
+PROD-0191,Le droit de changer à la pointe,clothing,vendor_020,445.45
+PROD-0192,L'avantage de louer à sa source,HOME,vendor_017,416.7
+PROD-0193,L'avantage de concrétiser vos projets en toute tranquilité,electronic,vendor_019,348.1
+PROD-0194,L'art d'évoluer autrement,HOME,vendor_008,528.77
+PROD-0195,L'art d'atteindre vos buts de manière efficace,Home,vendor_007,
+PROD-0196,Le droit d'évoluer plus facilement,clothing,vendor_009,944.65
+PROD-0197,Le confort d'atteindre vos buts à sa source,clothing,vendor_014,
+PROD-0198,La possibilité de louer à sa source,ELEC,vendor_008,133.41
+PROD-0199,L'art de louer en toute tranquilité,Food,vendor_012,560.37
+PROD-0200,La liberté d'évoluer à sa source,electronic,vendor_014,399.69
